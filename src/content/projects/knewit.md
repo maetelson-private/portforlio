@@ -13,8 +13,7 @@ award: Excellence Award, ICT/SW Women's Startup Competition · Round 2, Startup 
 stack: [React Native, Expo Router, TypeScript, TanStack Query, Zustand, NativeWind, orval, Biome, Jest, Sentry, PostHog, Figma]
 links:
   live: https://knewit-app.github.io/proto/
-  repo: https://github.com/knewit-app/knewit-fe
-  repoPrivate: true
+  repo: https://github.com/knewit-app
   notion: https://u--x.notion.site/4000fb8090ab80bdbd83ec753adc5e0e
 ---
 
