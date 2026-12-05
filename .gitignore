@@ -10,3 +10,6 @@ Thumbs.db
 .claude/launch.json
 .claude/skills/
 skills-lock.json
+
+# 개인 메모 (사이트에 올라가지 않음)
+notes/
