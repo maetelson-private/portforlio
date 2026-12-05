@@ -4,8 +4,8 @@ summary: Sign-up prompts and onboarding-based personalization for the job platfo
 period: 2025.08 ~ 2025.09
 sort: 202508
 org: Corporate partner project (with Zighang)
-primary: strategy
-also: [data]
+primary: data
+also: [strategy]
 roles: [PM, Service planning]
 award: Excellence Award (2nd place), corporate project final presentation
 stack: [Notion, FigJam, Figma, Maze, React, Spring Boot, Clova OCR, GPT API]

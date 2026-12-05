@@ -9,9 +9,9 @@ interface Props {
 }
 const { projects } = Astro.props;
 
-const fieldsOf = (p: Project): AxisKey[] => [p.data.primary, ...p.data.also];
+// 탭은 대표 분야 하나로만 나눈다 (한 프로젝트는 한 탭에만). 함께 쓴 분야는 행에 작게 보인다
 const counts = Object.fromEntries(
-  axisOrder.map((k) => [k, projects.filter((p) => fieldsOf(p).includes(k)).length]),
+  axisOrder.map((k) => [k, projects.filter((p) => p.data.primary === k).length]),
 ) as Record<AxisKey, number>;
 // 수상 문구가 길면 첫 항목만
 const shortAward = (a?: string) => (a ? a.split(' · ')[0] : '');
@@ -50,7 +50,7 @@ const labels = Object.fromEntries(axisOrder.map((k) => [k, axes[k].label]));
         projects.map((p) => {
           const d = p.data;
           return (
-            <li class="row" data-fields={fieldsOf(p).join(' ')} data-primary={d.primary}>
+            <li class="row" data-primary={d.primary}>
               <a href={url(`/projects/${p.id}/`)}>
                 <span class="year">{d.period.slice(0, 4)}</span>
                 <span class="main">
@@ -99,7 +99,7 @@ const labels = Object.fromEntries(axisOrder.map((k) => [k, axes[k].label]));
     buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filter === field)));
     let shown = 0;
     rows.forEach((r) => {
-      const on = field === 'all' || r.dataset.fields.split(' ').includes(field);
+      const on = field === 'all' || r.dataset.primary === field;
       r.hidden = !on;
       if (on) shown++;
     });
