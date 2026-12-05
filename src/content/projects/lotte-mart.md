@@ -7,7 +7,7 @@ org: DECK (Ewha business strategy society) × Lotte Mart industry-academia proje
 primary: strategy
 also: [data, design]
 roles: [PM, Service planning, Design]
-mine: Led the research through to the concept: designed and analyzed the survey and interviews, found the fatigue insight the concept is built on, and designed the final deck.
+mine: "Led the research through to the concept: designed and analyzed the survey and interviews, found the fatigue insight the concept is built on, and designed the final deck."
 award: Grand Prize (1st place), Lotte Mart industry-academia project
 stack: [Google Forms, IDI, Case Study, PowerPoint]
 links:

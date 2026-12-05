@@ -7,7 +7,7 @@ org: Corporate partner project (with Zighang)
 primary: data
 also: [strategy]
 roles: [PM, Service planning]
-mine: As PM, led the project from research to the final pitch: reframed the problem after the first test failed, and designed the recommendation and ranking logic.
+mine: "As PM, led the project from research to the final pitch: reframed the problem after the first test failed, and designed the recommendation and ranking logic."
 award: Excellence Award (2nd place), corporate project final presentation
 stack: [Notion, FigJam, Figma, Maze, React, Spring Boot, Clova OCR, GPT API]
 links:

@@ -7,7 +7,7 @@ org: Ewha Womans University Entrepreneurship Interdisciplinary Major × Listing 
 primary: investment
 also: [strategy, data]
 roles: [ESG assessment framework design, Research · interviews, Value-up · buyer fit]
-mine: Worked on every part of the diligence, from choosing the framework and designing the 62 indicators to valuation, the deal structure, and buyer fit.
+mine: "Worked on every part of the diligence, from choosing the framework and designing the 62 indicators to valuation, the deal structure, and buyer fit."
 featured: true
 stack: [KVIC Venture ESG, MSCI ESG Key Issues, SASB E-commerce, Materiality matrix, EV/GMV comparable deals, DLOM]
 links:

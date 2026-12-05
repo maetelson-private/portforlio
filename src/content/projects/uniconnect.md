@@ -7,7 +7,7 @@ org: Startup team · UNIS Idea Startup Project · ORDA Come-up
 primary: design
 also: [strategy]
 roles: [Branding, UI/UX, Content, Planning, FE]
-mine: Shaped the service model and handled partnerships, and owned the brand, UI/UX, and content.
+mine: "Shaped the service model and handled partnerships, and owned the brand, UI/UX, and content."
 award: Selected for Pre-Startup Package Pre-incubating Y-STAR · UNIS Top Prize
 featured: true
 stack: [Figma, Branding, Instagram Content, React]

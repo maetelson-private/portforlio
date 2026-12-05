@@ -7,7 +7,7 @@ org: DECK (Ewha business strategy society) self-run industry project on Hyundai 
 primary: strategy
 also: [data, design]
 roles: [Data crawling · analysis, Research, Strategy · pricing, UX · mockups]
-mine: Proposed mining driver posts instead of relying on surveys alone, and worked on everything from the crawl and analysis to pricing, UX, and the in-car test.
+mine: "Proposed mining driver posts instead of relying on surveys alone, and worked on everything from the crawl and analysis to pricing, UX, and the in-car test."
 stack: [Web crawling, LLM labeling, PMI · Louvain clustering, Survey, IDI, Wizard of Oz test]
 ---
 

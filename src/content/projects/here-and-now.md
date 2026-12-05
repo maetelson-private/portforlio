@@ -6,7 +6,7 @@ sort: 202509
 org: KUSITMS cohort 32 meetup project · team of 8
 primary: strategy
 roles: [Planning lead, Research, BM · GTM]
-mine: As planning lead, set the business model, the core features, and the go-to-market plan.
+mine: "As planning lead, set the business model, the core features, and the go-to-market plan."
 stack: [User Research, IA, BM, GTM, TAM-SAM-SOM]
 links:
   notion: https://u--x.notion.site/2980fb8090ab8010b6b8fc939987faa4

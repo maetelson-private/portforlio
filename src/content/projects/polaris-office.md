@@ -7,7 +7,7 @@ org: DECK (Ewha business strategy society) × Polaris Office industry-academia p
 primary: strategy
 also: [data, design, development]
 roles: [PM, Service planning, Design, FE]
-mine: Led the bottleneck-based segmentation, proposed showing the strategy as a working prototype, and designed and built it on my own.
+mine: "Led the bottleneck-based segmentation, proposed showing the strategy as a working prototype, and designed and built it on my own."
 featured: true
 award: Grand Prize (1st place), Polaris Office industry-academia project
 stack: [React, TypeScript, Vite, Polaris UI, GitHub Pages]

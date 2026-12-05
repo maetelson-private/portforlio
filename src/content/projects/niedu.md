@@ -6,7 +6,7 @@ sort: 202511
 org: UNIS (Ewha startup society)
 primary: strategy
 roles: [Planning lead, Research, BM]
-mine: As planning lead, framed the problem from 21 interviews, and designed the business model and the 34-person comparison test.
+mine: "As planning lead, framed the problem from 21 interviews, and designed the business model and the 34-person comparison test."
 award: Grand Prize, UNIS Demo Day · Top Prize, Mock Investment Competition
 links:
   notion: https://u--x.notion.site/2a00fb8090ab80399bb7f500e2910702
