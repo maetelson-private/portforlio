@@ -315,18 +315,18 @@ const links = [
     margin: 10px 0 0;
   }
 
-  /* Approach: 번호 단계 */
-  .prose :global(h2[id^='approach'] + ul) {
+  /* Approach · Key decisions: 번호 단계 */
+  .prose :global(h2:is([id^='approach'], [id^='key-decisions']) + ul) {
     counter-reset: step;
     gap: 0;
     border-top: 1px solid var(--line);
   }
-  .prose :global(h2[id^='approach'] + ul > li) {
+  .prose :global(h2:is([id^='approach'], [id^='key-decisions']) + ul > li) {
     counter-increment: step;
     padding: 18px 0 18px 44px;
     border-bottom: 1px solid var(--line);
   }
-  .prose :global(h2[id^='approach'] + ul > li)::before {
+  .prose :global(h2:is([id^='approach'], [id^='key-decisions']) + ul > li)::before {
     content: counter(step);
     top: 18px;
     width: auto;
@@ -337,6 +337,17 @@ const links = [
     line-height: 1.75;
     color: var(--muted);
     font-variant-numeric: tabular-nums;
+  }
+
+  /* 결정마다 첫 문장을 굵은 한 줄로: 훑어볼 때 이것만 읽어도 흐름이 보이게 */
+  .prose :global(h2[id^='key-decisions'] + ul > li > strong:first-child) {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 600;
+    color: var(--text);
+  }
+  .prose :global(h2[id^='key-decisions'] + ul > li > strong:first-child + br) {
+    display: none;
   }
 
   /* Outcome: 결과 하나에 한 행 */

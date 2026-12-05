@@ -1,6 +1,6 @@
 ---
 title: Polaris Office × DECK
-summary: Lock-in strategy and interactive prototype to make Polaris Office the first choice across Gen Z's whole document workflow
+summary: Found that people keep apps where their habits and saved work live, and built four Gen Z segment strategies around it, each testable in a working prototype
 period: 2026.05 ~ 2026.06
 sort: 202605
 org: DECK (Ewha business strategy society) × Polaris Office industry-academia project · team of 5
@@ -18,22 +18,36 @@ links:
 
 ## Problem
 
-Polaris Office supports the whole document workflow, but actual use was concentrated in opening and editing files (47.3%). DAU dropped every off-season for college students and job seekers (July to August, January to February), and the team defined the cause as "a structure where daily routines and work assets don't build up."
+Polaris Office covers the whole document workflow, but 88.4% of its users (n=129) only open and edit files in it, and 38.8% had used it before and stopped. Usage fell every time student and job-seeker document demand fell. The question was how to keep Gen Z using it through the year, not just at deadlines.
 
-## Approach
+## Key decisions
 
-- Measured pain point scores for each of 7 document workflow stages through surveys and IDIs.
-- Split the target into 4 clusters by "productivity tool maturity" and "bottleneck intensity" (retention / active use / subscription conversion / upselling).
-- Designed 5 cluster strategies ("Keep to Polaris," "AI Research Board," "Career Path," "Final Room," "Review Room") and 2 general strategies ("Survey Matrix," "Graph Builder").
-- Built a web prototype where all 7 strategies can be tried hands-on. Also wrote brand audit and link check scripts to keep it in line with the Polaris UI design system tokens.
-- Redesigned the screen flows through AS-IS / TO-BE user tests.
+- **Define lock-in as routine plus saved work**  
+  In our survey, people kept apps out of daily habit (45.7%) or because their records lived there (32%), more often than for lack of a substitute (23.4%). So every strategy had to create either a repeat habit or work that builds up inside Polaris.
+- **Segment by bottleneck, not by age or school year**  
+  Pain scores across seven stages of document work varied sharply between users, so we split them by tool maturity and bottleneck intensity into four groups, and tied each group to one business goal: retention, active use, paid conversion, or upsell.
+- **Match feature depth to how involved each group is**  
+  Light users, 35% of whom had already left, get a low-effort inbox for outside files and links instead of advanced AI. Job seekers, 63% of whom had used Polaris and left, rated the final review stage 4.33 out of 5 for pain, so they get Final Room, a pre-submission check, and a Career Path plan sold in one- and three-month terms that match hiring seasons. Heavy project users already know Polaris (97.4%), so they get collaboration and version features to upsell.
+- **Show it as a prototype, not slides**  
+  Every strategy runs in a web prototype built on the Polaris UI design system, so each flow could be tested before and after the change.
 
 ## Outcome
 
 - Grand Prize (1st place), Polaris Office industry-academia project
-- User test (N=20) results
-  - 67% fewer screen switches during research
-  - 81% lower drop-off during document work
-  - 95% fewer missed submission requirements
-  - 68% less time from making a graph to reusing it
-  - 30% less time spent finding tasks
+- Prototype tests, before vs after
+  - 95% fewer missed submission requirements (Final Room)
+  - 81% less drop-off during document work (Career Path)
+  - 67% fewer screen switches during research (AI Research Board)
+  - 67% less time checking feedback (Review Room)
+  - 68% less time from making a graph to reusing it (Graph Builder)
+  - 36% less time switching analysis combinations (Survey Matrix)
+  - 30% less time finding tasks (Keep to Polaris)
+- 20 students and job seekers reviewed the final strategies. Some said they would pay for Review Room before an important team presentation.
+
+## Role
+
+PM and service planning for a team of five. I also designed the screens and built the prototype front end in React and TypeScript.
+
+## Limits
+
+The prototype tests were small and run by our team, so the numbers show which flows worked better, not how the market would respond.

@@ -1,6 +1,6 @@
 ---
 title: Zighang Onboarding Personalization
-summary: Sign-up prompts and onboarding-based personalization for the job platform Zighang
+summary: Reframed a 0.66% sign-up rate as a missing reason to sign up, and designed onboarding and recommendations that show their value before asking for data
 period: 2025.08 ~ 2025.09
 sort: 202508
 org: Corporate partner project (with Zighang)
@@ -15,17 +15,28 @@ links:
 
 ## Problem
 
-The platform had a low sign-up conversion rate of 0.66%, and searching for job postings was tiring.
+Zighang grew to about 100,000 monthly job seekers by gathering postings from other sites. As it grew to 100,000 postings, its core promise of fast search started to break down. Personalization would fix that, but it needs user data, and Zighang doesn't force sign-up: only 0.66% of visitors signed up. Without sign-ups there's no personalization, and without personalization there's no reason to sign up.
 
-## Approach
+## Key decisions
 
-- Built a 3-layer personalization strategy from 10 in-depth interviews and a survey of 120 people: smart onboarding → AI hyper-personalized recommendations → real-time search assistance.
-- Structured onboarding as 5 required questions, an optional upload (cover letter/resume), and a completion carousel, and wrote a feature spec of about 50 items.
-- Designed a cover letter analysis pipeline: OCR → normalization → GPT skill mapping → visualized recommendation reasons.
-- Designed a real-time ranking over a 3-hour window (Score = 0.2×Views + 0.3×Bookmarks + 0.5×ApplyClicks).
-- Compared LLM models and designed a setup that cuts cost per request from $0.0055 to $0.00044 (about 90% savings).
-- Led FE/BE API discussions and pitched the final result to company stakeholders myself.
+- **Personalize instead of adding more content**  
+  Missing qualitative information, like team mood and honest reviews, was the most common complaint in 15 interviews. But users were already struggling to keep track of basic information, and more subjective content would add to that. Personalization gave value right away for little effort and acted directly on sign-ups.
+- **Drop the first hypothesis once it failed**  
+  We assumed a memo feature would make people sign up to save their notes. In the usability test, users didn't know what to write and said they'd just use Notion, and even a three-question onboarding lost people to small UI friction. The barrier wasn't sign-up itself; users had no clear reason to hand over their data.
+- **Show the value before asking for it**  
+  Logged-out users see a blurred preview of what they'd get, like the top-3 ranking or sample interview questions, next to a sign-up button, instead of hitting a wall.
+- **Recommend from what users already have**  
+  Filters only match surface conditions, but job seekers already have a cover letter and résumé. Recommendations are built from those and always show why a posting fits. The real-time ranking weights apply clicks highest (0.5, against 0.3 for bookmarks and 0.2 for views) because they show the strongest intent and are the hardest to game. To keep the AI part affordable, I compared LLMs and cut the cost per request from $0.0055 to $0.00044.
 
 ## Outcome
 
 - Excellence Award (2nd place), corporate project final presentation
+- Target set for launch: sign-up conversion from 0.66% to 1.5% or more with résumé-based recommendations
+
+## Role
+
+PM and service planning. I wrote the feature spec (about 50 items), led the API discussions between the frontend and backend developers, and presented the final result to Zighang.
+
+## Limits
+
+Only the memo and early onboarding ideas were tested with users. The redesigned flows and the conversion target weren't measured after the project ended.

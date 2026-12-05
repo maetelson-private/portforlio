@@ -1,6 +1,6 @@
 ---
 title: UNI:CONNECT
-summary: A brand sampling platform built on college student communities for targeted marketing
+summary: A platform that turns student groups' yearly sponsorship scramble into a repeatable sampling channel for brands, starting with exam-season snack events
 period: 2025.07 ~ Present
 sort: 202507.8
 org: Startup team · UNIS Idea Startup Project · ORDA Come-up
@@ -17,17 +17,29 @@ links:
       href: https://www.instagram.com/uni___connect/
 ---
 
-## Role
+## Problem
 
-- **Design**: Branding, UI/UX, and all Instagram content
-- **Planning**: Turned the traditional ad agency model into a data-driven channel, and handled external partnerships
-- **FE**: Built the UI in React
+Before starting, our team had reached out to more than 500 companies and matched about 50 sponsorships through student councils, festival committees, and clubs. Every year the demand came back, such as snacks for exam season and goods for festivals, but every year the process started from zero. Student groups had no way to prove they were reliable, and brands had no way to find the right groups or measure what a sponsorship got them, so most deals were one-off.
+
+## Key decisions
+
+- **Own the whole cycle, not just the listing**  
+  Existing services stopped at listings, curation, or reviewer programs. We handle the proposal, contract, school paperwork, and the result report, because the reset every year happened in exactly those steps.
+- **Start with exam-season snack events**  
+  The demand is fixed and comes back every semester, so it was the fastest way to prove the model with food and drink brands.
+- **Make it small enough for small brands**  
+  A 50-person sampling package costs ₩50,000, about ₩1,000 per person reached, and brands pay a 5 to 10% commission per deal, so a brand can test once before committing.
+- **Sell the data brands can't buy elsewhere**  
+  Department, club, and interest context of a student group is first-party data that ad platforms don't have, which is what makes the targeting worth paying for.
 
 ## Outcome
 
-- Delivered about 14,000 sponsored products with 18 student councils across 4 universities in the Sinchon area and 3 companies, reaching 36,407 people
+- About 14,000 sponsored products delivered with 18 student councils across 4 universities in Sinchon and 3 companies, reaching 36,407 people
+- Early MVP against the old way, by the team's own count: matching in under 48 hours instead of 2 weeks, sampling cost per person ₩1,000 instead of ₩5,000, participation 90% instead of 65%
 - Selected for the 2025 Pre-Startup Package Pre-incubating Y-STAR
 - Top Prize, UNIS Idea Startup Project
-- Selected for and completed Orange Planet Running Mate, cohort 4
-- Selected for the ORDA Come-up track
-- Selected for the Startup Bay IR & Networking Camp in Seogwipo
+- Selected for Orange Planet Running Mate (cohort 4), the ORDA Come-up track, and the Startup Bay IR & Networking Camp
+
+## Role
+
+I owned the brand, the design system, UI/UX and service flows, and all Instagram content. I also built the UI in React and worked on partnerships.

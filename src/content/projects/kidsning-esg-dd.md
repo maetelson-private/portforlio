@@ -1,6 +1,6 @@
 ---
 title: Kidsning M&A ESG Due Diligence
-summary: Sell-side ESG due diligence on a parenting commerce company preparing for a sale
+summary: Sell-side ESG due diligence on a parenting commerce company, showing that its risks were fixable gaps to price in rather than reasons to walk away
 period: 2026.03 ~ 2026.06
 sort: 202606.5
 org: Ewha Womans University Entrepreneurship Interdisciplinary Major × Listing M&A Due Diligence Project · team of 6
@@ -8,29 +8,37 @@ primary: investment
 also: [strategy, data]
 roles: [ESG assessment framework design, Research · interviews, Value-up · buyer fit]
 featured: true
-stack: [KVIC Venture ESG, MSCI ESG Key Issue, SASB E-commerce, Materiality matrix, EV/GMV comparable transactions, DLOM]
+stack: [KVIC Venture ESG, MSCI ESG Key Issues, SASB E-commerce, Materiality matrix, EV/GMV comparable deals, DLOM]
 links:
   notion: https://u--x.notion.site/4190fb8090ab8073afb8c7293a585a06
 ---
 
 ## Problem
 
-Kidsning is a vertical parenting commerce platform with a network of 750+ sellers. It had just turned an operating profit and was pursuing a sale that could transfer up to 100% of control. Before negotiations, the team had to work out how non-financial risks would affect price, deal terms, and the likelihood of a deal closing.
+Kidsning is a parenting commerce platform with a network of more than 750 sellers. It had just reached operating profit and was preparing a sale that could transfer up to full control. Before negotiations began, the question was how its non-financial risks would affect the price, the deal terms, and whether a deal would close at all.
 
-## Approach
+## Key decisions
 
-- **Industry and company analysis**: The parenting market is growing despite fewer births because spending per child keeps rising, and purchases in the category depend heavily on recommendations. A positioning map showed an empty spot for "a player offering both trusted recommendations and transactions," and we concluded the market is shifting toward M&A, where players acquire this capability instead of building it.
-- **Framework selection**: Scored 64 domestic and global ESG frameworks on deal fit (×0.5), stage fit (×0.3), and industry specificity (×0.2), and chose KVIC (base), MSCI (cross-check), and SASB E-commerce (industry standard).
-- **Diligence indicator design**: Rebuilt KVIC's 40 items (15 kept, 18 revised, 7 removed, 29 added) into 62 diligence indicators (E 20, S 27, G 15). Added platform-specific risks such as algorithmic recommendation transparency, seller onboarding review, and seller settlement, and tagged each indicator with a Deal Impact label that links it to deal terms.
-- **Weighting**: Set E at 20% because the company runs on rented cloud infrastructure, and gave S and G 40% each since they tie directly to data and seller protection.
-- **Risk quantification**: Estimated remediation cost, timeline, deal terms (R&W, CP, Covenant, Earn-out), and multiple impact for each key risk.
-- **Valuation**: Used EV/GMV comparable transaction multiples instead of EV/EBITDA because earnings were still small, and reflected an ESG remediation premium and an illiquidity discount.
+- **Choose frameworks by deal fit, not by name**  
+  We scored 64 ESG frameworks on fit with an M&A deal (×0.5), fit with an early-stage company (×0.3), and industry specificity (×0.2). KVIC Venture ESG became the base, MSCI the cross-check, and SASB E-commerce the industry anchor. B Corp was dropped as a certification rather than a deal tool, the UN SDGs because they don't measure anything, and ISMS-P was kept only as a privacy backup.
+- **Fix what the base framework misses**  
+  KVIC assumes a manufacturer, isn't linked to deal terms, and has nothing on platform risks. So we moved weight from E to S and G (20/40/40, since the company has no factory or data center of its own), added indicators for recommendation algorithms, seller screening, and seller settlement, and tagged every indicator with the deal term it would feed: a warranty, a closing condition, or a covenant. The 40 KVIC items became 62 indicators.
+- **Value on GMV, not earnings**  
+  Earnings were still too small for an EBITDA multiple to mean anything, and comparable vertical commerce deals are priced on GMV. We used comparable-deal GMV multiples, adjusted for ESG fixes and for the shares not being publicly traded.
+- **Recommend a phased transfer of control**  
+  Of four deal structures, partial stakes left the buyer unable to fix governance, and a shared arrangement blurred accountability. A flexible transfer of control, with an earn-out tied to the ESG grade and growth, gives the buyer control while the founder's know-how moves over in stages.
 
 ## Outcome
 
-- Overall grade C (conditional), weighted compliance 30.9%, 6 key risks identified (3 HIGH, 3 MED)
-- None of the 6 were legal violations. All were gaps in documentation, measurement, or separation of authority, so we judged them discount factors that could be resolved within 6 months after acquisition
-- Fixing all 6 moves the grade from C to B, adds +0.6x to the multiple, and adds up to ₩3B in enterprise value
-- Valuation range: Floor 1.4x (about ₩7.0B) / Fair 1.7x (about ₩8.7B) / Target 2.0x (about ₩10.2B)
-- Compared 4 deal structures and recommended a flexible transfer of control (up to 100%) plus an earn-out tied to ESG grade and GMV
-- Deliverables: 41-page final presentation, framework comparison scorecard, 62-indicator diligence system, risk map, Valuation Bridge, 6-month quick-win and M&A roadmap
+- Grade C (conditional), with six key risks concentrated in child data, product safety, and seller protection
+- None of the six were legal violations. All were missing documentation, measurement, or separation of duties, fixable within about six months after the deal, so we treated them as a discount on price rather than a deal-breaker.
+- Each risk was linked to a remediation cost, a timeline, a deal term, and its effect on the multiple, plus a six-month plan to move the grade from C to B.
+- Buyer fit: group-level ESG disclosure becomes mandatory in Korea in phases from 2028, so Kidsning's data governance lowers an acquirer's own disclosure risk.
+
+## Role
+
+One of six team members. I worked on designing the assessment framework, the interviews, and the value-up and buyer-fit analysis.
+
+## Limits
+
+This was a preliminary diligence built on company-provided material and management interviews. Figures could change in a full diligence, and company financials and valuation figures are left out here because the report is confidential.
