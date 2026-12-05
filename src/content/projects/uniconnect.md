@@ -42,4 +42,4 @@ Before starting, our team had reached out to more than 500 companies and matched
 
 ## Role
 
-I owned the brand, the design system, UI/UX and service flows, and all Instagram content. I also built the UI in React and worked on partnerships.
+I shaped the service model, turning the usual ad-agency approach into a channel built on student group data, and handled partnerships with brands and student groups. I also owned the brand, the design system, UI/UX and service flows, and all Instagram content, and built the UI in React.
