@@ -7,6 +7,7 @@ org: Corporate partner project (with Zighang)
 primary: data
 also: [strategy]
 roles: [PM, Service planning]
+mine: As PM, led the project from research to the final pitch: reframed the problem after the first test failed, and designed the recommendation and ranking logic.
 award: Excellence Award (2nd place), corporate project final presentation
 stack: [Notion, FigJam, Figma, Maze, React, Spring Boot, Clova OCR, GPT API]
 links:
@@ -16,6 +17,13 @@ links:
 ## Problem
 
 Zighang grew to about 100,000 monthly job seekers by gathering postings from other sites. As it grew to 100,000 postings, its core promise of fast search started to break down. Personalization would fix that, but it needs user data, and Zighang doesn't force sign-up: only 0.66% of visitors signed up. Without sign-ups there's no personalization, and without personalization there's no reason to sign up.
+
+## What I did
+
+- Ran the interviews and the usability test, and reframed the problem after the memo hypothesis failed.
+- Wrote the feature spec (about 50 items), including the blurred previews and the onboarding flow.
+- Designed the résumé-based recommendations and the ranking weights, and compared LLMs to cut the cost per request by about 90%.
+- Led the API discussions between frontend and backend, and presented the final result to Zighang.
 
 ## Key decisions
 
@@ -32,10 +40,6 @@ Zighang grew to about 100,000 monthly job seekers by gathering postings from oth
 
 - Excellence Award (2nd place), corporate project final presentation
 - Target set for launch: sign-up conversion from 0.66% to 1.5% or more with résumé-based recommendations
-
-## Role
-
-PM and service planning. I wrote the feature spec (about 50 items), led the API discussions between the frontend and backend developers, and presented the final result to Zighang.
 
 ## Limits
 

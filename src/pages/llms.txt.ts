@@ -12,7 +12,7 @@ export const GET: APIRoute = async ({ site }) => {
   const line = (p: (typeof projects)[number]) => {
     const d = p.data;
     const fields = [d.primary, ...d.also].map((k) => axes[k].label).join(', ');
-    const extra = [d.period, fields, d.roles.join(', '), d.award].filter(Boolean).join('; ');
+    const extra = [d.period, fields, d.mine ? `my part: ${d.mine}` : d.roles.join(', '), d.award].filter(Boolean).join('; ');
     return `- [${d.title}](${abs(`/projects/${p.id}/`, site)}): ${d.summary} (${extra})`;
   };
 

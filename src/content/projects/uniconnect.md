@@ -7,6 +7,7 @@ org: Startup team · UNIS Idea Startup Project · ORDA Come-up
 primary: design
 also: [strategy]
 roles: [Branding, UI/UX, Content, Planning, FE]
+mine: Shaped the service model and handled partnerships, and owned the brand, UI/UX, and content.
 award: Selected for Pre-Startup Package Pre-incubating Y-STAR · UNIS Top Prize
 featured: true
 stack: [Figma, Branding, Instagram Content, React]
@@ -21,15 +22,21 @@ links:
 
 Before starting, our team had reached out to more than 500 companies and matched about 50 sponsorships through student councils, festival committees, and clubs. Every year the demand came back, such as snacks for exam season and goods for festivals, but every year the process started from zero. Student groups had no way to prove they were reliable, and brands had no way to find the right groups or measure what a sponsorship got them, so most deals were one-off.
 
+## What I did
+
+- Shaped the service model: running the whole sponsorship cycle, starting with exam-season snack events, and selling student group data that brands can't buy elsewhere.
+- Handled partnerships with brands and student groups.
+- Owned the brand, the design system, UI/UX and service flows, and all Instagram content, and built the UI in React.
+
 ## Key decisions
 
-- **Own the whole cycle, not just the listing**  
+- <span class="call">My call</span> **Own the whole cycle, not just the listing**  
   Existing services stopped at listings, curation, or reviewer programs. We handle the proposal, contract, school paperwork, and the result report, because the reset every year happened in exactly those steps.
-- **Start with exam-season snack events**  
+- <span class="call">My call</span> **Start with exam-season snack events**  
   The demand is fixed and comes back every semester, so it was the fastest way to prove the model with food and drink brands.
 - **Make it small enough for small brands**  
   A 50-person sampling package costs ₩50,000, about ₩1,000 per person reached, and brands pay a 5 to 10% commission per deal, so a brand can test once before committing.
-- **Sell the data brands can't buy elsewhere**  
+- <span class="call">My call</span> **Sell the data brands can't buy elsewhere**  
   Department, club, and interest context of a student group is first-party data that ad platforms don't have, which is what makes the targeting worth paying for.
 
 ## Outcome
@@ -39,7 +46,3 @@ Before starting, our team had reached out to more than 500 companies and matched
 - Selected for the 2025 Pre-Startup Package Pre-incubating Y-STAR
 - Top Prize, UNIS Idea Startup Project
 - Selected for Orange Planet Running Mate (cohort 4), the ORDA Come-up track, and the Startup Bay IR & Networking Camp
-
-## Role
-
-I shaped the service model, turning the usual ad-agency approach into a channel built on student group data, and handled partnerships with brands and student groups. I also owned the brand, the design system, UI/UX and service flows, and all Instagram content, and built the UI in React.

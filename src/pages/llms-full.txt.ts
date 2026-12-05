@@ -13,11 +13,12 @@ export const GET: APIRoute = async ({ site }) => {
       `- Period: ${d.period}`,
       d.org && `- Client: ${d.org}`,
       `- Role: ${d.roles.join(', ')}`,
+      d.mine && `- My part: ${d.mine}`,
       `- Fields: ${[d.primary, ...d.also].map((k) => axes[k].label).join(', ')}`,
       d.award && `- Recognition: ${d.award}`,
       d.stack.length && `- Tools and methods: ${d.stack.join(', ')}`,
     ].filter(Boolean);
-    return `# ${d.title}\n\n> ${d.summary}\n\n${facts.join('\n')}\n\n${(p.body ?? '').trim()}`;
+    return `# ${d.title}\n\n> ${d.summary}\n\n${facts.join('\n')}\n\n${(p.body ?? '').trim().replaceAll('<span class="call">My call</span> ', '(My call) ')}`;
   });
   const text = `# ${profile.name} (${profile.handle}): all projects\n\n> ${profile.intro}\n\n${parts.join('\n\n---\n\n')}\n`;
   return new Response(text, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });

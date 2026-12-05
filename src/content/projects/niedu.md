@@ -6,6 +6,7 @@ sort: 202511
 org: UNIS (Ewha startup society)
 primary: strategy
 roles: [Planning lead, Research, BM]
+mine: As planning lead, framed the problem from 21 interviews, and designed the business model and the 34-person comparison test.
 award: Grand Prize, UNIS Demo Day · Top Prize, Mock Investment Competition
 links:
   notion: https://u--x.notion.site/2a00fb8090ab80399bb7f500e2910702
@@ -15,10 +16,16 @@ links:
 
 People in their 20s and 30s read the news but often can't explain it, like why a war pushes up the price of gold. Summary newsletters and AI give a feeling of having read something without anything sticking, deeper knowledge services are too hard for casual readers, and newspaper-in-education programs are built for school kids.
 
+## What I did
+
+- Framed the problem as structuring, not reading, from the 21 interviews.
+- Designed the subscription model and the comparison test with 34 people.
+- Planned the features with the team of nine (planning 4, design 1, development 4).
+
 ## Key decisions
 
-- **Treat it as a structuring problem, not a reading problem**  
-  We interviewed 21 people in their 20s and 30s, both those who had given up on the news and those who kept going. They quit at three points: finding news costs more than it's worth, missing background makes them stop halfway, and nothing tells them their knowledge is growing. So the product had to organize the news, not just shorten it.
+- <span class="call">My call</span> **Treat it as a structuring problem, not a reading problem**  
+  We interviewed 21 people in their 20s and 30s, both those who had given up on the news and those who kept going. They quit at three points: finding news costs more than it's worth, missing background makes them stop halfway, and nothing tells them their knowledge is growing. From that, I framed the product's job as organizing the news, not just shortening it.
 - **Pick one fix for each drop-off point**  
   Related articles are bundled into one issue to cut the search, each issue separates the facts from the different outlets' viewpoints, a three-level quiz makes people put the issue in their own words, and a review calendar brings it back later.
 - **Base the quiz on how memory works**  
@@ -34,10 +41,6 @@ People in their 20s and 30s read the news but often can't explain it, like why a
   - Time to grasp one issue across outlets: 30 to 18 seconds
   - Quiz and reasoning score: 251 to 295
   - Self-rated confidence in reading the news: 3.1 to 4.7 out of 5
-
-## Role
-
-Planning lead in a team of nine (planning 4, design 1, development 4).
 
 ## Limits
 

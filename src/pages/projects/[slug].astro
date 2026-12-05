@@ -54,6 +54,14 @@ const links = [
       </nav>
       <h1>{p.title}</h1>
       <p class="lede">{p.summary}</p>
+      {
+        p.mine && (
+          <p class="mine">
+            <span class="mine-label">My part</span>
+            {p.mine}
+          </p>
+        )
+      }
 
       {
         (links.length > 0 || p.links.repoPrivate) && (
@@ -175,6 +183,25 @@ const links = [
     font-size: clamp(17px, 1.6vw, 20px);
     line-height: 1.6;
     color: var(--text-2);
+  }
+  /* 팀 프로젝트 안에서 내가 한 것: 첫 화면에서 바로 읽히게 */
+  .mine {
+    display: grid;
+    gap: 6px;
+    max-width: 52ch;
+    margin-top: 24px;
+    padding-left: 16px;
+    border-left: 2px solid var(--line-strong);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text);
+  }
+  .mine-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
   }
   .actions {
     display: flex;
@@ -340,14 +367,27 @@ const links = [
   }
 
   /* 결정마다 첫 문장을 굵은 한 줄로: 훑어볼 때 이것만 읽어도 흐름이 보이게 */
-  .prose :global(h2[id^='key-decisions'] + ul > li > strong:first-child) {
+  .prose :global(h2[id^='key-decisions'] + ul > li > strong) {
     display: block;
     margin-bottom: 4px;
     font-weight: 600;
     color: var(--text);
   }
-  .prose :global(h2[id^='key-decisions'] + ul > li > strong:first-child + br) {
+  .prose :global(h2[id^='key-decisions'] + ul > li > strong + br) {
     display: none;
+  }
+
+  .prose :global(.call) {
+    display: inline-block;
+    margin-bottom: 6px;
+    padding: 1px 7px;
+    border: 1px solid var(--line-strong);
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-2);
   }
 
   /* Outcome: 결과 하나에 한 행 */

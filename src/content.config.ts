@@ -21,6 +21,8 @@ const projects = defineCollection({
     /** 함께 쓰인 다른 역량 축. 해당 축 페이지의 '관련 프로젝트'에 나온다 */
     also: z.array(axis).default([]),
     roles: z.array(z.string()),
+    /** 상세 페이지 맨 위에 보이는 '내가 한 것' 한 줄 */
+    mine: z.string().optional(),
     featured: z.boolean().default(false),
     award: z.string().optional(),
     /** Featured 카드에 크게 보여줄 핵심 수치 */
