@@ -6,12 +6,14 @@ import { axes, profile } from '../../data/site';
 import { getProjects, type Project } from '../../lib/projects';
 import { url } from '../../lib/url';
 import { projectSchema } from '../../lib/seo';
+import { MOVED } from '../../data/moved';
 
 export async function getStaticPaths() {
   const all = await getProjects();
   // 다음 프로젝트는 Work 목록에 보이는 것들 안에서 돈다
   const listed = all.filter((p) => !p.data.archive);
-  return all.map((project) => {
+  // 새 홈(public/index.html)에 사례로 옮긴 프로젝트는 astro.config의 redirects로 넘긴다
+  return all.filter((p) => !MOVED.has(p.id)).map((project) => {
     const i = listed.findIndex((p) => p.id === project.id);
     const next = listed[(i + 1) % listed.length];
     return { params: { slug: project.id }, props: { project, next, total: listed.length } };
