@@ -368,15 +368,15 @@ window.PROJECTS = [
 ];
 
 window.EXPERIENCE = [
-  ["2026.03 –", "KNEWIT (startup)", "Founder & CEO"],
-  ["2026.03 –", "DECK, Ewha business strategy society", "Head of Research"],
-  ["2025.09 – 2026.02", "UMC, Ewha chapter", "Design Lead"],
+  ["2026.10 –", "KNEWIT (startup)", "Founder & CEO"],
+  ["2026", "DECK, Ewha business strategy society", "Head of Research"],
+  ["2025.09 – 2026.08", "UMC, Ewha chapter", "Design Lead"],
   ["2025.09 – 2025.12", "KUSITMS, 32nd cohort", "Product Planner"],
   ["2025.03 – 2025.08", "UMC, Ewha chapter · BeautiFlow", "Designer"],
-  ["2025.02 –", "Merry Claus performance volunteer group", "Service and performance planner, marketing PM"],
-  ["2025.02 –", "UNIS, Ewha startup society", "Frontend, backend and design; partnerships"],
-  ["2024.09 – 2025.01", "CEOS, Sinchon IT startup club, 20th cohort", "Product Planner"],
-  ["2024.07 – 2024.08", "FutuRES College, Hyundai Motor Chung Mong-Koo Foundation", "Completed"]
+  ["2025.02 – 2025.08", "Merry Claus performance volunteer group, cohort 20", "Concert planning, marketing PM"],
+  ["2025", "UNIS, Ewha IT startup society", "Development, design and partnerships"],
+  ["2024.09 – 2025.01", "CEOS, Sinchon IT startup club, 20th cohort", "Product Planner, Active Mentor"],
+  ["2024.07 – 2024.08", "FutuRES College, Hyundai Motor Chung Mong-Koo Foundation", "Completed (cohort 3)"]
 ];
 
 window.TOOLS = [
