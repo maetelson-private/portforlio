@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haneul Son — Casebook</title>
+<meta name="description" content="Haneul Son. Strategy, data and building, 2024–2026.">
+<style>
+@font-face{font-family:"Bricolage";src:url(fonts/bricolage-grotesque-latin-standard-normal.woff2) format("woff2");font-weight:200 800;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:"Inter Tight";src:url(fonts/inter-tight-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Geist Mono";src:url(fonts/geist-mono-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Geist Mono";src:url(fonts/geist-mono-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+
+:root{
+  --k:#000;--w:#fff;--g2:#d9d9d9;--g5:#6e6e6e;
+  --m:clamp(20px,3.2vw,48px);      /* outer margin */
+  --gt:clamp(12px,1.6vw,24px);     /* gutter */
+  --cols:12;
+  --s1:8px;--s2:16px;--s3:24px;--s4:40px;--s5:64px;--s6:clamp(96px,10vw,160px);
+  --f:"Inter Tight",system-ui,sans-serif;--d:"Bricolage",system-ui,sans-serif;--mono:"Geist Mono",ui-monospace,monospace;
+  --e:cubic-bezier(.2,.7,.1,1);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--w);color:var(--k);font:400 17px/1.55 var(--f);letter-spacing:-.006em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:inherit}
+video{display:block;max-width:100%}
+::selection{background:var(--k);color:var(--w)}
+
+/* 12-column grid */
+.grid{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));column-gap:var(--gt);padding-inline:var(--m)}
+.c1-3{grid-column:1/4}.c4-6{grid-column:4/7}.c7-9{grid-column:7/10}.c10-12{grid-column:10/13}
+.c4-9{grid-column:4/10}.c4-12{grid-column:4/13}.c1-12{grid-column:1/13}
+
+/* type */
+.lab{font:500 11px/1.35 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.lab.g{color:var(--g5)}
+.d1{margin:0;font-family:var(--d);font-weight:800;font-stretch:75%;font-variation-settings:"opsz" 96;font-size:clamp(56px,8.4vw,144px);line-height:.86;letter-spacing:-.012em}
+.d2{margin:0;font-family:var(--d);font-weight:800;font-stretch:75%;font-variation-settings:"opsz" 96;font-size:clamp(36px,4.2vw,68px);line-height:.92;letter-spacing:-.01em}
+.d3{margin:0;font-weight:600;font-size:clamp(22px,1.8vw,28px);line-height:1.1;letter-spacing:-.022em}
+.lead{margin:0;font-weight:400;font-size:clamp(20px,1.95vw,30px);line-height:1.25;letter-spacing:-.022em}
+.small{font-size:14px;line-height:1.45;letter-spacing:0}
+.g5{color:var(--g5)}
+.r{text-align:right}
+.ul{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .5s var(--e)}
+a:hover .ul,button:hover .ul,.case:hover .ul{background-size:100% 1px}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--w);border-bottom:1px solid var(--k);align-items:center;height:52px}
+.top .me{font-weight:600;font-size:15px;letter-spacing:-.015em}
+.top nav{display:flex;justify-content:space-between;font-size:14px;font-weight:500}
+
+/* hero */
+.hero{padding-top:var(--s4)}
+.name{grid-column:1/13;margin:0;font-family:var(--d);font-weight:800;font-stretch:75%;font-variation-settings:"opsz" 96;line-height:.8;letter-spacing:-.01em;white-space:nowrap}
+.name span{display:inline}
+.frame{position:relative;overflow:hidden;background:var(--k)}
+.frame video{width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:transform 1.2s var(--e),opacity .6s}
+.frame.nv video{opacity:0}
+.hero .frame{grid-column:1/13;aspect-ratio:12/5;margin-top:var(--s4)}
+.cap{padding-block:var(--s3) var(--s4);border-bottom:1px solid var(--k);row-gap:var(--s3)}
+.meta{display:grid;gap:var(--s2);align-content:start}
+.meta div{font-size:14px;line-height:1.4}
+.meta .lab{display:block;margin-bottom:4px}
+
+/* section head */
+.sec{padding-top:var(--s6)}
+.sh{align-items:end;padding-bottom:var(--s4)}
+.sh .lab{padding-bottom:6px}
+
+/* selected work */
+.case{border-top:1px solid var(--k);padding-block:var(--s2) var(--s5);row-gap:var(--s2);cursor:pointer}
+.case .row{grid-column:1/13;display:grid;grid-template-columns:subgrid}
+.case .frame{grid-column:1/9;aspect-ratio:16/9}
+.case:hover .frame video{transform:scale(1.025)}
+.case .txt{grid-column:9/13;display:flex;flex-direction:column;justify-content:space-between;gap:var(--s3)}
+.case .txt p{margin:var(--s2) 0 0;font-size:15px;line-height:1.5;color:var(--g5);max-width:34ch}
+.case .fig b{display:block;font-family:var(--d);font-weight:800;font-stretch:75%;font-variation-settings:"opsz" 96;font-size:clamp(52px,5.6vw,92px);line-height:.86;letter-spacing:-.01em}
+.case .fig span{display:block;margin-top:var(--s1);font-size:14px;line-height:1.4;max-width:28ch}
+.case .go{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--k);padding-top:var(--s1);font-size:14px;font-weight:500}
+.case .go i{font-style:normal;transition:transform .4s var(--e)}
+.case:hover .go i{transform:translateX(6px)}
+
+/* index */
+.ix{list-style:none;margin:0;padding:0;border-top:1px solid var(--k)}
+.ix button{width:100%;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));column-gap:var(--gt);align-items:baseline;padding-block:14px;border-bottom:1px solid var(--g2);transition:background .25s,color .25s}
+.ix button:hover,.ix button:focus-visible{background:var(--k);color:var(--w);outline:0}
+.ix button:hover .g5{color:#bdbdbd}
+.ix .n{grid-column:1/2}.ix .y{grid-column:2/3}
+.ix .t{grid-column:3/7;font-weight:600;font-size:18px;line-height:1.2;letter-spacing:-.018em}
+.ix .l{grid-column:7/11;font-size:14px;line-height:1.45}
+.ix .s{grid-column:11/13;text-align:right;font-family:var(--d);font-weight:800;font-stretch:75%;font-size:24px;line-height:1;letter-spacing:0}
+
+/* about */
+.about{row-gap:var(--s5)}
+.xp{grid-column:4/13;display:grid;grid-template-columns:subgrid;border-top:1px solid var(--k)}
+.xp div{grid-column:1/-1;display:grid;grid-template-columns:subgrid;padding-block:12px;border-bottom:1px solid var(--g2);font-size:15px;line-height:1.4}
+.xp .p{grid-column:1/3;padding-top:3px}.xp .o{grid-column:3/7}.xp .ro{grid-column:7/10;color:var(--g5)}
+.tl{grid-column:4/13;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--gt);row-gap:var(--s4);border-top:1px solid var(--k);padding-top:var(--s2)}
+.tl p{margin:6px 0 0;font-size:15px;line-height:1.45}
+
+/* contact */
+.contact{margin-top:var(--s6);background:var(--k);color:var(--w);padding-block:var(--s2) var(--s3);row-gap:var(--s4)}
+.contact .frame{grid-column:1/7;aspect-ratio:4/3;background:#111}
+.contact .lab.g{color:#9a9a9a}
+.contact .right{grid-column:7/13;display:flex;flex-direction:column;justify-content:space-between;gap:var(--s4)}
+.mail{display:block;font-family:var(--d);font-weight:800;font-stretch:75%;font-variation-settings:"opsz" 96;font-size:clamp(34px,4.4vw,72px);line-height:1;letter-spacing:-.005em;overflow-wrap:anywhere}
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gt);border-top:1px solid #fff;padding-top:var(--s1);font-size:14px;font-weight:500}
+.foot{grid-column:1/13;display:flex;justify-content:space-between;gap:var(--s2);border-top:1px solid #333;padding-top:var(--s2)}
+
+/* case page */
+.cp{position:fixed;inset:0;z-index:50;background:var(--w);overflow-y:auto;overscroll-behavior:contain;transform:translateY(100%);transition:transform .8s var(--e),visibility 0s .8s;visibility:hidden}
+.cp.on{transform:none;visibility:visible;transition:transform .8s var(--e)}
+.cp .bar{position:sticky;top:0;z-index:2;background:var(--w);border-bottom:1px solid var(--k);height:52px;align-items:center}
+.cp .bar nav{display:flex;justify-content:flex-end;gap:var(--s3);font-size:14px;font-weight:500;white-space:nowrap}
+.cp .bar .tt{font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cp .hd{padding-block:var(--s5) var(--s4);row-gap:var(--s3)}
+.cp .hd .d1{grid-column:1/13}
+.cp .frame{grid-column:1/13;aspect-ratio:12/5}
+.cp .ph{display:flex;align-items:flex-end;padding:var(--s3);color:var(--w)}
+.cp .ph b{font-family:var(--d);font-weight:800;font-stretch:75%;font-variation-settings:"opsz" 96;font-size:clamp(80px,14vw,240px);line-height:.82;letter-spacing:-.01em}
+.cp .mt{padding-block:var(--s3);border-bottom:1px solid var(--k);row-gap:var(--s3)}
+.cp .mt div{font-size:14px;line-height:1.45}
+.cp .mt .lab{display:block;margin-bottom:6px}
+.cp .kf{padding-block:var(--s5);border-bottom:1px solid var(--k);align-items:end;row-gap:var(--s3)}
+.cp .kf b{display:block;font-family:var(--d);font-weight:800;font-stretch:75%;font-variation-settings:"opsz" 96;font-size:clamp(60px,7vw,120px);line-height:.84;letter-spacing:-.01em}
+.blk{padding-block:var(--s4);border-bottom:1px solid var(--g2);row-gap:var(--s2)}
+.blk .body{grid-column:4/10}
+.blk p{margin:0 0 1em;max-width:62ch}
+.blk ul{margin:0;padding:0;list-style:none;max-width:62ch}
+.blk li{position:relative;padding-left:28px;margin-bottom:.7em}
+.blk li::before{content:"";position:absolute;left:0;top:.75em;width:14px;height:1px;background:var(--k)}
+.dec{counter-reset:d;max-width:62ch}
+.dec div{counter-increment:d;padding-top:var(--s2);margin-bottom:var(--s3);border-top:1px solid var(--k)}
+.dec h4{margin:0 0 var(--s1);font-weight:600;font-size:20px;line-height:1.2;letter-spacing:-.02em}
+.dec h4::before{content:counter(d,decimal-leading-zero);display:block;font:500 11px/1.3 var(--mono);letter-spacing:.06em;margin-bottom:6px;color:var(--g5)}
+.dec p{margin:0}
+.nx{padding-block:var(--s5) var(--s6);align-items:end;row-gap:var(--s2)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .9s var(--e),transform .9s var(--e)}
+.rv.in{opacity:1;transform:none}
+
+/* grid overlay (press G) */
+.gl{position:fixed;inset:0;z-index:99;pointer-events:none;display:none}
+.gl.on{display:grid}
+.gl i{background:rgba(0,0,0,.04);border-inline:1px solid rgba(0,0,0,.12)}
+
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
+@media (max-width:900px){
+  :root{--cols:4}
+  .c1-3,.c4-6,.c7-9,.c10-12,.c4-9,.c4-12,.c1-12,.name,.hero .frame,.case .frame,.case .txt,.contact .frame,.contact .right,.foot,.cp .hd .d1,.cp .frame,.blk .body,.xp,.tl{grid-column:1/-1}
+  .case .row{grid-column:1/-1}.case .row .c1-3{grid-column:1/3}.case .row .c4-9{display:none}.case .row .c10-12{grid-column:3/5}
+  .top nav{grid-column:2/5;gap:var(--s2);justify-content:flex-end}.top .c4-6,.top .c7-9{display:none}.top .me{grid-column:1/2;white-space:nowrap}
+  .hero .frame{aspect-ratio:4/3}
+  .meta.c10-12{grid-template-columns:1fr 1fr}
+  .ix .n{display:none}.ix .y{grid-column:1/2}.ix .t,.ix .l,.ix .s{grid-column:2/5}.ix .l,.ix .s{margin-top:4px}.ix .s{text-align:left;font-size:15px}
+  .xp div{grid-template-columns:1fr}.xp .p,.xp .o,.xp .ro{grid-column:1/-1}
+  .tl{grid-template-columns:1fr 1fr}
+  .cp .frame{aspect-ratio:4/3}
+  .cp .bar .tt{display:none}.cp .bar nav{grid-column:2/5}.cp .bar .c1-3{grid-column:1/2;white-space:nowrap}
+  .cp .mt .c1-3,.cp .mt .c4-6,.cp .mt .c7-9,.cp .mt .c10-12{grid-column:span 2}
+  .contact .c10-12{grid-column:1/-1;text-align:left}
+  .foot{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="top grid">
+  <a href="#" class="me c1-3">Haneul Son</a>
+  <span class="lab g c4-6">Strategy / Data / Build</span>
+  <span class="lab g c7-9">Casebook 2024–2026</span>
+  <nav class="c10-12" aria-label="Sections"><a href="#work"><span class="ul">Work</span></a><a href="#index"><span class="ul">Index</span></a><a href="#about"><span class="ul">About</span></a><a href="#contact"><span class="ul">Contact</span></a></nav>
+</header>
+
+<main>
+<section class="hero grid" aria-label="Introduction">
+  <h1 class="name" id="name"><span>Haneul Son</span></h1>
+  <div class="frame rv"><video data-k="hero" muted loop playsinline autoplay></video></div>
+</section>
+<section class="cap grid" aria-label="Statement">
+  <span class="lab c1-3">(00) Statement</span>
+  <p class="lead c4-9 rv">I find the real problem, prove it with numbers, and then build the thing to see if it holds.</p>
+  <div class="meta c10-12 rv">
+    <div><span class="lab g">Studies</span>Computer Science, Ewha Womans University</div>
+    <div><span class="lab g">Building</span>KNEWIT, as founder</div>
+    <div><span class="lab g">Open to</span>Strategy and consulting roles</div>
+  </div>
+</section>
+
+<section class="sec" id="work" aria-label="Selected work">
+  <div class="sh grid"><span class="lab c1-3">(01) Selected work</span><h2 class="d1 c4-12 rv">Seven cases</h2></div>
+  <div id="cases"></div>
+</section>
+
+<section class="sec" id="index" aria-label="All projects">
+  <div class="sh grid"><span class="lab c1-3">(02) Index</span><h2 class="d1 c4-12 rv">All seventeen</h2></div>
+  <div class="grid"><ol class="ix c1-12" id="ix"></ol></div>
+</section>
+
+<section class="sec" id="about" aria-label="About">
+  <div class="sh grid"><span class="lab c1-3">(03) About</span><h2 class="d1 c4-12 rv">Profile</h2></div>
+  <div class="grid about">
+    <span class="lab g c1-3">In short</span>
+    <p class="lead c4-9 rv" id="intro"></p>
+    <div class="meta c10-12 rv"><div><span class="lab g">Education</span><span id="school"></span></div></div>
+    <span class="lab g c1-3">Experience</span>
+    <div class="xp" id="xp"></div>
+    <span class="lab g c1-3">Tools</span>
+    <div class="tl" id="tools"></div>
+  </div>
+</section>
+
+<section class="contact grid" id="contact" aria-label="Contact">
+  <span class="lab g c1-3">(04) Contact</span>
+  <span class="lab g c4-9">Hiring, collaboration, or a question about a case</span>
+  <span class="lab g c10-12 r" id="clk"></span>
+  <div class="frame rv"><video data-k="contact" muted loop playsinline></video></div>
+  <div class="right">
+    <h2 class="d1">Write<br>to me</h2>
+    <div>
+      <button class="mail" id="mail" title="Copy address"></button>
+      <span class="lab g" id="cpy" style="display:block;margin-top:10px">Click to copy</span>
+    </div>
+    <div class="links" id="links"></div>
+  </div>
+  <div class="foot lab g"><span>© 2026 Haneul Son</span><span>Footage: Pexels, in greyscale</span><span>Press G to see the grid</span></div>
+</section>
+</main>
+
+<article class="cp" id="cp" aria-hidden="true" aria-label="Case">
+  <div class="bar grid">
+    <span class="lab c1-3" id="cn"></span>
+    <span class="tt c4-9" id="ctt"></span>
+    <nav class="c10-12"><button id="pv"><span class="ul">← Prev</span></button><button id="nx"><span class="ul">Next →</span></button><button id="cl"><span class="ul">Close ✕</span></button></nav>
+  </div>
+  <div id="cb"></div>
+</article>
+
+<div class="gl grid" id="gl" aria-hidden="true"></div>
+
+<script src="data.js"></script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const P=window.PROJECTS,C=window.CLIPS,S=window.SITE;
+const MAIN=['hyundai-fod','kidsning-esg-dd','polaris-office','lotte-mart','knewit','zighang','niedu'];
+const FL=Object.fromEntries(window.FIELDS);
+const pad=n=>String(n).padStart(2,'0');
+
+/* video: local greyscale file first, then the online copy */
+function arm(v,k){const c=C[k];const f=v.closest('.frame');if(!c){f&&f.classList.add('nv');return}
+  let t=0;const srcs=['media/'+c.file,c.src];
+  const next=()=>{if(t>=srcs.length){f&&f.classList.add('nv');return}v.src=srcs[t++]};
+  v.addEventListener('error',next);next()}
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting)v.play().catch(()=>{});else v.pause()}),{threshold:.15});
+function vid(v){v.muted=true;arm(v,v.dataset.k);io.observe(v)}
+
+/* the name fills the 12 columns */
+function fit(){const h=$('#name');h.style.fontSize='100px';const r=document.createRange();
+  const w=Math.max(...$$('#name span').map(s=>{r.selectNodeContents(s);return r.getBoundingClientRect().width}));
+  h.style.fontSize=Math.min(100*h.getBoundingClientRect().width/w*.995,innerHeight*.42)+'px'}
+
+/* selected work */
+$('#cases').innerHTML=MAIN.map((s,i)=>{const p=P.find(x=>x.slug===s);const n=P.indexOf(p);
+  return `<article class="case grid rv" data-i="${n}" tabindex="0" role="link" aria-label="${esc(p.title)}">
+    <div class="row"><span class="lab c1-3">${pad(i+1)} / ${p.year}</span><span class="lab g c4-9">${p.fields.map(f=>esc(FL[f])).join(' · ')}</span><span class="lab g c10-12 r">${esc(p.award||'')}</span></div>
+    <div class="frame"><video data-k="${s}" muted loop playsinline preload="none"></video></div>
+    <div class="txt"><div><h3 class="d3"><span class="ul">${esc(p.title)}</span></h3><p>${esc(p.line)}</p></div>
+      <div class="fig">${p.stat?`<b>${esc(p.stat[0])}</b><span>${esc(p.stat[1])}</span>`:''}</div>
+      <div class="go"><span>Read the case</span><i>→</i></div></div>
+  </article>`}).join('');
+
+/* index */
+$('#ix').innerHTML=P.map((p,i)=>`<li><button data-i="${i}"><span class="lab n">${pad(i+1)}</span><span class="lab y">${p.year}</span><span class="t">${esc(p.title)}</span><span class="l g5">${esc(p.line)}</span><span class="s">${p.stat?esc(p.stat[0]):''}</span></button></li>`).join('');
+
+/* about */
+$('#intro').textContent=S.intro;$('#school').textContent=S.school;
+$('#xp').innerHTML=window.EXPERIENCE.map(e=>`<div><span class="p lab">${esc(e[0])}</span><span class="o">${esc(e[1])}</span><span class="ro">${esc(e[2])}</span></div>`).join('');
+$('#tools').innerHTML=window.TOOLS.map(t=>`<div><span class="lab">${esc(t[0])}</span><p>${esc(t[1])}</p></div>`).join('');
+
+/* contact */
+$('#mail').textContent=S.email;
+$('#mail').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(S.email).then(()=>{$('#cpy').textContent='Copied';setTimeout(()=>$('#cpy').textContent='Click to copy',1600)})};
+$('#links').innerHTML=S.links.map(l=>`<a href="${esc(l[1])}" target="_blank" rel="noopener"><span class="ul">${esc(l[0])} ↗</span></a>`).join('');
+const clk=()=>{$('#clk').textContent='Seoul '+new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit'})};clk();setInterval(clk,30000);
+
+/* case page */
+const cp=$('#cp');let cur=-1;
+const blk=(t,h)=>h?`<section class="blk grid"><span class="lab c1-3">${t}</span><div class="body">${h}</div></section>`:'';
+const ul=a=>a&&a.length?`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
+function render(i){const p=P[i];cur=i;const nx=P[(i+1)%P.length];
+  $('#cn').textContent=`Case ${pad(i+1)} / ${P.length}`;$('#ctt').textContent=p.title;
+  const has=!!C[p.slug];
+  $('#cb').innerHTML=`
+  <header class="hd grid"><span class="lab c1-3">${p.year} · ${p.fields.map(f=>esc(FL[f])).join(' · ')}</span><span class="lab g c4-12">${esc(p.award||'')}</span><h1 class="d1">${esc(p.title)}</h1></header>
+  <div class="grid">${has?`<div class="frame"><video data-k="${p.slug}" muted loop playsinline autoplay></video></div>`:`<div class="frame ph"><b>${esc(p.stat?p.stat[0]:p.year)}</b></div>`}</div>
+  <div class="mt grid">
+    <div class="c1-3"><span class="lab g">Client</span>${esc(p.client||'—')}</div>
+    <div class="c4-6"><span class="lab g">Period</span>${esc(p.period||'—')}</div>
+    <div class="c7-9"><span class="lab g">Role</span>${esc(p.role||'—')}</div>
+    <div class="c10-12"><span class="lab g">Tools &amp; methods</span>${esc(p.tools||'—')}</div>
+  </div>
+  <div class="kf grid"><span class="lab c1-3">Summary</span><p class="lead c4-9">${esc(p.line)}</p>${p.stat?`<div class="c10-12"><b>${esc(p.stat[0])}</b><span class="small" style="display:block;margin-top:8px">${esc(p.stat[1])}</span></div>`:''}</div>
+  ${blk('My part',p.part?`<p>${esc(p.part)}</p>`:'')}
+  ${blk('Problem',p.problem?`<p>${esc(p.problem)}</p>`:'')}
+  ${blk('What I did',ul(p.did))}
+  ${blk('Decisions',p.decisions&&p.decisions.length?`<div class="dec">${p.decisions.map(d=>`<div><h4>${esc(d[0])}</h4><p>${esc(d[1])}</p></div>`).join('')}</div>`:'')}
+  ${blk('Outcome',ul(p.outcome))}
+  ${blk('Limits',p.limits?(Array.isArray(p.limits)?ul(p.limits):`<p>${esc(p.limits)}</p>`):'')}
+  <div class="nx grid"><span class="lab c1-3">Next case</span><button class="c4-12" data-go="${(i+1)%P.length}"><span class="d2 ul">${esc(nx.title)} →</span></button></div>`;
+  cp.scrollTop=0;
+  cp.querySelectorAll('video').forEach(v=>{v.muted=true;arm(v,v.dataset.k);v.play().catch(()=>{})});
+  cp.querySelector('[data-go]').onclick=e=>{e.stopPropagation();go(+e.currentTarget.dataset.go)};
+}
+function go(i){location.hash=P[i].slug}
+function route(){const s=location.hash.slice(1);const i=P.findIndex(p=>p.slug===s);
+  if(i>=0){render(i);cp.classList.add('on');cp.setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}
+  else{cp.classList.remove('on');cp.setAttribute('aria-hidden','true');document.body.style.overflow='';cp.querySelectorAll('video').forEach(v=>v.pause())}}
+addEventListener('hashchange',route);
+$('#cl').onclick=()=>{history.pushState('',document.title,location.pathname+location.search);route()};
+$('#pv').onclick=()=>go((cur-1+P.length)%P.length);$('#nx').onclick=()=>go((cur+1)%P.length);
+document.addEventListener('click',e=>{const t=e.target.closest('[data-i]');if(t)go(+t.dataset.i)});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Enter'&&e.target.matches('.case'))go(+e.target.dataset.i);
+  if(cp.classList.contains('on')){if(e.key==='Escape')$('#cl').click();if(e.key==='ArrowRight')$('#nx').click();if(e.key==='ArrowLeft')$('#pv').click()}
+  if((e.key==='g'||e.key==='G')&&!e.metaKey&&!e.ctrlKey&&!e.altKey)$('#gl').classList.toggle('on')});
+
+/* grid overlay */
+function gl(){const n=parseInt(getComputedStyle(document.documentElement).getPropertyValue('--cols'))||12;$('#gl').innerHTML='<i></i>'.repeat(n)}
+
+/* reveal */
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+$$('.rv').forEach(el=>ro.observe(el));
+
+$$('main video').forEach(vid);
+fit();gl();document.fonts.ready.then(fit);addEventListener('resize',()=>{fit();gl()});
+route();
+</script>
+</body>
+</html>
