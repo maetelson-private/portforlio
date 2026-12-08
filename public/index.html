@@ -146,10 +146,6 @@ a:hover .ul,button:hover .ul,.case:hover .ul{background-size:100% 1px}
 .rv{opacity:0;transform:translateY(16px);transition:opacity .9s var(--e),transform .9s var(--e)}
 .rv.in{opacity:1;transform:none}
 
-/* grid overlay (press G) */
-.gl{position:fixed;inset:0;z-index:99;pointer-events:none;display:none}
-.gl.on{display:grid}
-.gl i{background:rgba(0,0,0,.04);border-inline:1px solid rgba(0,0,0,.12)}
 
 :focus-visible{outline:2px solid currentColor;outline-offset:3px}
 
@@ -231,7 +227,7 @@ a:hover .ul,button:hover .ul,.case:hover .ul{background-size:100% 1px}
     </div>
     <div class="links" id="links"></div>
   </div>
-  <div class="foot lab g"><span>© 2026 Haneul Son</span><span>Footage: Pexels, in greyscale</span><span>Press G to see the grid</span></div>
+  <div class="foot lab g"><span>© 2026 Haneul Son</span><span>Footage: Pexels, in greyscale</span></div>
 </section>
 </main>
 
@@ -243,8 +239,6 @@ a:hover .ul,button:hover .ul,.case:hover .ul{background-size:100% 1px}
   </div>
   <div id="cb"></div>
 </article>
-
-<div class="gl grid" id="gl" aria-hidden="true"></div>
 
 <script src="data.js"></script>
 <script>
@@ -331,18 +325,15 @@ $('#pv').onclick=()=>go((cur-1+P.length)%P.length);$('#nx').onclick=()=>go((cur+
 document.addEventListener('click',e=>{const t=e.target.closest('[data-i]');if(t)go(+t.dataset.i)});
 document.addEventListener('keydown',e=>{
   if(e.key==='Enter'&&e.target.matches('.case'))go(+e.target.dataset.i);
-  if(cp.classList.contains('on')){if(e.key==='Escape')$('#cl').click();if(e.key==='ArrowRight')$('#nx').click();if(e.key==='ArrowLeft')$('#pv').click()}
-  if((e.key==='g'||e.key==='G')&&!e.metaKey&&!e.ctrlKey&&!e.altKey)$('#gl').classList.toggle('on')});
+  if(cp.classList.contains('on')){if(e.key==='Escape')$('#cl').click();if(e.key==='ArrowRight')$('#nx').click();if(e.key==='ArrowLeft')$('#pv').click()}});
 
-/* grid overlay */
-function gl(){const n=parseInt(getComputedStyle(document.documentElement).getPropertyValue('--cols'))||12;$('#gl').innerHTML='<i></i>'.repeat(n)}
 
 /* reveal */
 const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
 $$('.rv').forEach(el=>ro.observe(el));
 
 $$('main video').forEach(vid);
-fit();gl();document.fonts.ready.then(fit);addEventListener('resize',()=>{fit();gl()});
+fit();document.fonts.ready.then(fit);addEventListener('resize',fit);
 route();
 </script>
 </body>

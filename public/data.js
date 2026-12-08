@@ -93,7 +93,7 @@ window.PROJECTS = [
   limits: "This was a preliminary diligence built on company-provided material and management interviews. Figures could change in a full diligence, and company financials and valuation figures are left out because the report is confidential."
 },
 {
-  slug: "polaris-office", year: 2026, title: "Polaris Office × DECK", fields: ["strategy","data","design","development"],
+  slug: "polaris-office", year: 2026, title: "Polaris Office", fields: ["strategy","data","design","development"],
   award: "Grand Prize (1st place), Polaris Office industry-academia project",
   line: "Found that people keep apps where their habits and saved work live, and built four Gen Z segment strategies around it, each testable in a working prototype",
   part: "Led the bottleneck-based segmentation, proposed showing the strategy as a working prototype, and designed and built it on my own.",
