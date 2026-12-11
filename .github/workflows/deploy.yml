@@ -38,3 +38,22 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+
+  # 배포가 끝나면 Bing·Naver·Yandex 등(IndexNow)에 바뀐 주소를 알린다. 실패해도 배포에는 영향 없음
+  indexnow:
+    needs: deploy
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: Ping IndexNow
+        env:
+          HOST: maetelson-private.github.io
+          ROOT: https://maetelson-private.github.io/portforlio
+          KEY: fd22b8b7dcc39711a7a8ec6d03fc3b67
+        run: |
+          sleep 30
+          urls=$(curl -fsSL "$ROOT/sitemap-0.xml" | grep -o '<loc>[^<]*' | sed 's/<loc>//' | jq -R . | jq -sc .)
+          jq -n --arg host "$HOST" --arg key "$KEY" --arg loc "$ROOT/$KEY.txt" --argjson urls "$urls" \
+            '{host:$host,key:$key,keyLocation:$loc,urlList:$urls}' > body.json
+          curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' --data @body.json

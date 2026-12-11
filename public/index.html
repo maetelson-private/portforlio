@@ -3,15 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Haneul Son — Portfolio</title>
-<meta name="description" content="Haneul Son. I find the real problem, prove it with numbers, and then build the thing to see if it holds.">
+<title>Haneul Son (손하늘) | Portfolio</title>
+<meta name="description" content="Portfolio of Haneul Son (손하늘), a Computer Science student at Ewha Womans University working in strategy, investment due diligence, data, design and development.">
+<meta name="author" content="Haneul Son">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://maetelson-private.github.io/portforlio/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Haneul Son — Portfolio">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="sitemap" href="sitemap-index.xml">
+<link rel="alternate" type="text/plain" href="llms.txt" title="Plain-text summary for AI assistants">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Haneul Son">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Haneul Son | Portfolio">
 <meta property="og:description" content="I find the real problem, prove it with numbers, and then build the thing to see if it holds.">
 <meta property="og:url" content="https://maetelson-private.github.io/portforlio/">
 <meta property="og:image" content="https://maetelson-private.github.io/portforlio/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Haneul Son, portfolio">
+<meta property="profile:first_name" content="Haneul"><meta property="profile:last_name" content="Son">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Haneul Son | Portfolio">
+<meta name="twitter:description" content="I find the real problem, prove it with numbers, and then build the thing to see if it holds.">
+<meta name="twitter:image" content="https://maetelson-private.github.io/portforlio/og.png">
+<noscript><style>.rv{opacity:1;transform:none}</style></noscript>
+<!--jsonld-->
 <style>
 @font-face{font-family:"Bricolage";src:url(fonts/bricolage-grotesque-latin-standard-normal.woff2) format("woff2");font-weight:200 800;font-stretch:75% 100%;font-display:swap}
 @font-face{font-family:"Inter Tight";src:url(fonts/inter-tight-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
@@ -40,6 +54,8 @@ video{display:block;max-width:100%}
 
 /* type */
 .lab{font:500 13px/1.4 var(--f);letter-spacing:-.005em;font-variant-numeric:tabular-nums}
+h2.lab{margin:0}
+.pg .cp{position:static;transform:none;visibility:visible;overflow:visible;transition:none}
 .lab.g{font-weight:400;color:var(--g5)}
 .d1{margin:0;font-family:var(--d);font-weight:800;font-stretch:75%;font-variation-settings:"opsz" 96;font-size:clamp(56px,8.4vw,144px);line-height:.86;letter-spacing:-.012em}
 .d2{margin:0;font-family:var(--d);font-weight:800;font-stretch:75%;font-variation-settings:"opsz" 96;font-size:clamp(36px,4.2vw,68px);line-height:.92;letter-spacing:-.01em}
@@ -88,9 +104,9 @@ a:hover .ul,button:hover .ul,.case:hover .ul{background-size:100% 1px}
 
 /* index */
 .ix{list-style:none;margin:0;padding:0;border-top:1px solid var(--k)}
-.ix button{width:100%;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));column-gap:var(--gt);align-items:baseline;padding-block:14px;border-bottom:1px solid var(--g2);transition:background .25s,color .25s}
-.ix button:hover,.ix button:focus-visible{background:var(--k);color:var(--w);outline:0}
-.ix button:hover .g5{color:#bdbdbd}
+.ix a{width:100%;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));column-gap:var(--gt);align-items:baseline;padding-block:14px;border-bottom:1px solid var(--g2);transition:background .25s,color .25s}
+.ix a:hover,.ix a:focus-visible{background:var(--k);color:var(--w);outline:0}
+.ix a:hover .g5{color:#bdbdbd}
 .ix .n{grid-column:1/2}.ix .y{grid-column:2/4}
 .ix .t{grid-column:4/7;font-weight:600;font-size:17px;line-height:1.2;letter-spacing:-.018em}
 .ix .l{grid-column:7/11;font-size:14px;line-height:1.45}
@@ -137,8 +153,8 @@ a:hover .ul,button:hover .ul,.case:hover .ul{background-size:100% 1px}
 .blk li::before{content:"";position:absolute;left:0;top:.75em;width:14px;height:1px;background:var(--k)}
 .dec{counter-reset:d;max-width:62ch}
 .dec div{counter-increment:d;padding-top:var(--s2);margin-bottom:var(--s3);border-top:1px solid var(--k)}
-.dec h4{margin:0 0 var(--s1);font-weight:600;font-size:20px;line-height:1.2;letter-spacing:-.02em}
-.dec h4::before{content:counter(d,decimal-leading-zero);display:block;font:400 13px/1.4 var(--f);font-variant-numeric:tabular-nums;margin-bottom:6px;color:var(--g5)}
+.dec h3{margin:0 0 var(--s1);font-weight:600;font-size:20px;line-height:1.2;letter-spacing:-.02em}
+.dec h3::before{content:counter(d,decimal-leading-zero);display:block;font:400 13px/1.4 var(--f);font-variant-numeric:tabular-nums;margin-bottom:6px;color:var(--g5)}
 .dec p{margin:0}
 .nx{padding-block:var(--s5) var(--s6);align-items:end;row-gap:var(--s2)}
 
@@ -161,6 +177,7 @@ a:hover .ul,button:hover .ul,.case:hover .ul{background-size:100% 1px}
   .tl{grid-template-columns:1fr 1fr}
   .cp .frame{aspect-ratio:4/3}
   .cp .bar .tt{display:none}.cp .bar nav{grid-column:2/5}.cp .bar .c1-3{grid-column:1/2;white-space:nowrap}
+.pg .cp .bar .cn{display:none}
   .cp .mt .c1-3,.cp .mt .c4-6,.cp .mt .c7-9,.cp .mt .c10-12{grid-column:span 2}
   .contact .c10-12{grid-column:1/-1;text-align:left}
   .foot{flex-direction:column}
@@ -241,13 +258,11 @@ a:hover .ul,button:hover .ul,.case:hover .ul{background-size:100% 1px}
 </article>
 
 <script src="data.js"></script>
+<script src="tpl.js"></script>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const P=window.PROJECTS,C=window.CLIPS,S=window.SITE;
-const MAIN=['hyundai-fod','kidsning-esg-dd','polaris-office','lotte-mart','knewit','zighang','niedu'];
-const FL=Object.fromEntries(window.FIELDS);
-const pad=n=>String(n).padStart(2,'0');
+const P=window.PROJECTS,C=window.CLIPS,S=window.SITE,T=window.TPL;
+const pad=T.pad;
 
 /* video: local greyscale file first, then the online copy */
 function arm(v,k){const c=C[k];const f=v.closest('.frame');if(!c){f&&f.classList.add('nv');return}
@@ -262,55 +277,25 @@ function fit(){const h=$('#name');h.style.fontSize='100px';const r=document.crea
   const w=Math.max(...$$('#name span').map(s=>{r.selectNodeContents(s);return r.getBoundingClientRect().width}));
   h.style.fontSize=Math.min(100*h.getBoundingClientRect().width/w*.995,innerHeight*.42)+'px'}
 
-/* selected work */
-$('#cases').innerHTML=MAIN.map((s,i)=>{const p=P.find(x=>x.slug===s);const n=P.indexOf(p);
-  return `<article class="case grid rv" data-i="${n}" tabindex="0" role="link" aria-label="${esc(p.title)}">
-    <div class="txt"><span class="lab">${pad(i+1)}&emsp;${p.year}</span>
-      <div><h3 class="d3"><span class="ul">${esc(p.title)}</span></h3><p>${esc(p.line)}</p></div>
-      <div class="fig">${p.stat?`<b>${esc(p.stat[0])}</b><span>${esc(p.stat[1])}</span>`:''}</div>
-      <div class="lab g">${p.fields.map(f=>esc(FL[f])).join(', ')}${p.award?`<br>${esc(p.award)}`:''}</div>
-      <div class="go"><span>Read the case</span><i>→</i></div></div>
-    <div class="frame"><video data-k="${s}" muted loop playsinline preload="none"></video></div>
-  </article>`}).join('');
-
-/* index */
-$('#ix').innerHTML=P.map((p,i)=>`<li><button data-i="${i}"><span class="lab n">${pad(i+1)}</span><span class="lab y">${p.year}</span><span class="t">${esc(p.title)}</span><span class="l g5">${esc(p.line)}</span><span class="s">${p.stat?esc(p.stat[0]):''}</span></button></li>`).join('');
-
-/* about */
+/* selected work, index, about (the build writes the same markup into the HTML) */
+$('#cases').innerHTML=T.cards(P);
+$('#ix').innerHTML=T.index(P);
 $('#intro').textContent=S.intro;$('#school').textContent=S.school;
-$('#xp').innerHTML=window.EXPERIENCE.map(e=>`<div><span class="p lab">${esc(e[0])}</span><span class="o">${esc(e[1])}</span><span class="ro">${esc(e[2])}</span></div>`).join('');
-$('#tools').innerHTML=window.TOOLS.map(t=>`<div><span class="lab">${esc(t[0])}</span><p>${esc(t[1])}</p></div>`).join('');
+$('#xp').innerHTML=T.xp(window.EXPERIENCE);
+$('#tools').innerHTML=T.tools(window.TOOLS);
 
 /* contact */
 $('#mail').textContent=S.email;
 $('#mail').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(S.email).then(()=>{$('#cpy').textContent='Copied';setTimeout(()=>$('#cpy').textContent='Click to copy',1600)})};
-$('#links').innerHTML=S.links.map(l=>`<a href="${esc(l[1])}" target="_blank" rel="noopener"><span class="ul">${esc(l[0])} ↗</span></a>`).join('');
+$('#links').innerHTML=T.links(S.links);
 const clk=()=>{const t='Seoul '+new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit'});$('#clk').textContent=t;$('#clk2').textContent=t};clk();setInterval(clk,30000);
 
 /* case page */
 const cp=$('#cp');let cur=-1;
-const blk=(t,h)=>h?`<section class="blk grid"><span class="lab c1-3">${t}</span><div class="body">${h}</div></section>`:'';
-const ul=a=>a&&a.length?`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
-function render(i){const p=P[i];cur=i;const nx=P[(i+1)%P.length];
-  $('#cn').textContent=`Case ${pad(i+1)} / ${P.length}`;$('#ctt').textContent=p.title;
-  const has=!!C[p.slug];
-  $('#cb').innerHTML=`
-  <header class="hd grid"><span class="lab c1-3">${p.year}&emsp;${p.fields.map(f=>esc(FL[f])).join(', ')}</span><span class="lab g c4-12">${esc(p.award||'')}</span><h1 class="d1">${esc(p.title)}</h1></header>
-  <div class="grid">${has?`<div class="frame"><video data-k="${p.slug}" muted loop playsinline autoplay></video></div>`:`<div class="frame ph"><b>${esc(p.stat?p.stat[0]:p.year)}</b></div>`}</div>
-  <div class="mt grid">
-    <div class="c1-3"><span class="lab g">Client</span>${esc(p.client||'—')}</div>
-    <div class="c4-6"><span class="lab g">Period</span>${esc(p.period||'—')}</div>
-    <div class="c7-9"><span class="lab g">Role</span>${esc(p.role||'—')}</div>
-    <div class="c10-12"><span class="lab g">Tools &amp; methods</span>${esc(p.tools||'—')}</div>
-  </div>
-  <div class="kf grid"><span class="lab c1-3">Summary</span><p class="lead c4-9">${esc(p.line)}</p>${p.stat?`<div class="c10-12"><b>${esc(p.stat[0])}</b><span class="small" style="display:block;margin-top:8px">${esc(p.stat[1])}</span></div>`:''}</div>
-  ${blk('My part',p.part?`<p>${esc(p.part)}</p>`:'')}
-  ${blk('Problem',p.problem?`<p>${esc(p.problem)}</p>`:'')}
-  ${blk('What I did',ul(p.did))}
-  ${blk('Decisions',p.decisions&&p.decisions.length?`<div class="dec">${p.decisions.map(d=>`<div><h4>${esc(d[0])}</h4><p>${esc(d[1])}</p></div>`).join('')}</div>`:'')}
-  ${blk('Outcome',ul(p.outcome))}
-  ${blk('Limits',p.limits?(Array.isArray(p.limits)?ul(p.limits):`<p>${esc(p.limits)}</p>`):'')}
-  <div class="nx grid"><span class="lab c1-3">Next case</span><button class="c4-12" data-go="${(i+1)%P.length}"><span class="d2 ul">${esc(nx.title)} →</span></button></div>`;
+const TITLE=document.title;
+function render(i){const p=P[i];cur=i;
+  $('#cn').textContent=`Case ${pad(i+1)} / ${P.length}`;$('#ctt').textContent=p.title;document.title=`${p.title} | Haneul Son`;
+  $('#cb').innerHTML=T.caseBody(P,i,C);
   cp.scrollTop=0;
   cp.querySelectorAll('video').forEach(v=>{v.muted=true;arm(v,v.dataset.k);v.play().catch(()=>{})});
   cp.querySelector('[data-go]').onclick=e=>{e.stopPropagation();go(+e.currentTarget.dataset.go)};
@@ -318,13 +303,13 @@ function render(i){const p=P[i];cur=i;const nx=P[(i+1)%P.length];
 function go(i){location.hash=P[i].slug}
 function route(){const s=location.hash.slice(1);const i=P.findIndex(p=>p.slug===s);
   if(i>=0){render(i);cp.classList.add('on');cp.setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}
-  else{cp.classList.remove('on');cp.setAttribute('aria-hidden','true');document.body.style.overflow='';cp.querySelectorAll('video').forEach(v=>v.pause())}}
+  else{cp.classList.remove('on');cp.setAttribute('aria-hidden','true');document.body.style.overflow='';cp.querySelectorAll('video').forEach(v=>v.pause());document.title=TITLE}}
 addEventListener('hashchange',route);
 $('#cl').onclick=()=>{history.pushState('',document.title,location.pathname+location.search);route()};
 $('#pv').onclick=()=>go((cur-1+P.length)%P.length);$('#nx').onclick=()=>go((cur+1)%P.length);
-document.addEventListener('click',e=>{const t=e.target.closest('[data-i]');if(t)go(+t.dataset.i)});
+/* the links go to the case pages; a plain click opens the case here, ctrl/cmd-click still opens the page */
+document.addEventListener('click',e=>{const t=e.target.closest('[data-i]');if(!t||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button)return;e.preventDefault();go(+t.dataset.i)});
 document.addEventListener('keydown',e=>{
-  if(e.key==='Enter'&&e.target.matches('.case'))go(+e.target.dataset.i);
   if(cp.classList.contains('on')){if(e.key==='Escape')$('#cl').click();if(e.key==='ArrowRight')$('#nx').click();if(e.key==='ArrowLeft')$('#pv').click()}});
 
 
