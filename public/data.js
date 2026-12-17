@@ -171,7 +171,7 @@ window.PROJECTS = [
   award: "Excellence Award, ICT/SW Women's Startup Competition",
   line: "A coffee subscription service for independent cafés, built on card payment data, so cafés win regulars without paying for ads up front and can finally see who comes back",
   part: "Did all of the planning, from owner research to the business model, and built the whole iOS app frontend.",
-  client: "KNEWIT startup team · Capstone Design and Startup Project",
+  client: "KNEWIT startup team · Capstone Design and Startup Project", clientLabel: "Team",
   period: "2026.03 – Present", role: "CEO, Planning, Design, FE",
   tools: "React Native, Expo Router, TypeScript, TanStack Query, Zustand, NativeWind, orval, Biome, Jest, Sentry, PostHog, Figma",
   stat: ["5,654", "café owner posts read, 40 owners interviewed"],

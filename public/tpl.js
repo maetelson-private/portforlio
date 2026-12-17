@@ -42,7 +42,7 @@
   <header class="hd grid"><span class="lab c1-3">${p.year}&emsp;${fields(p)}</span><span class="lab g c4-12">${esc(p.award || '')}</span><h1 class="d1">${esc(p.title)}</h1></header>
   <div class="grid">${has ? `<div class="frame"><video data-k="${p.slug}" muted loop playsinline autoplay></video></div>` : `<div class="frame ph"><b>${esc(p.stat ? p.stat[0] : p.year)}</b></div>`}</div>
   <div class="mt grid">
-    ${meta('Client', p.client, 'c1-3')}
+    ${meta(p.clientLabel || 'Client', p.client, 'c1-3')}
     ${meta('Period', p.period, 'c4-6')}
     ${meta('Role', p.role, 'c7-9')}
     ${meta('Tools &amp; methods', p.tools, 'c10-12')}

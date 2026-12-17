@@ -4,6 +4,7 @@ summary: A coffee subscription service for independent cafés, built on card pay
 period: 2026.03 ~ Present
 sort: 202603
 org: KNEWIT startup team · Capstone Design and Startup Project
+orgLabel: Team
 primary: development
 also: [strategy, design, data]
 roles: [CEO, Planning, Design, FE]
