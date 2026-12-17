@@ -3,7 +3,7 @@ title: Hyundai Next FoD
 summary: Mined 75,777 driver posts for the car features people would pay for, and showed that offering them in the car at the right moment beat listing them in a store
 period: 2026.10 ~ 2026.11
 sort: 202610
-org: DECK (Ewha business strategy society) self-run industry project on Hyundai Motor · team of 6
+org: Hyundai Motor
 primary: strategy
 also: [data, design]
 roles: [Data crawling · analysis, Research, Strategy · pricing, UX · mockups]

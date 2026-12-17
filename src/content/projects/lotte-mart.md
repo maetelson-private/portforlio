@@ -3,7 +3,7 @@ title: Lotte Mart 3040 Pilot Store
 summary: Reframed Lotte Mart's dwell-time goal as a decision-fatigue problem, and turned it into a meal-solution pilot store for working moms
 period: 2026.04 ~ 2026.05
 sort: 202604
-org: DECK (Ewha business strategy society) × Lotte Mart industry-academia project · team of 5
+org: Lotte Mart, Brand Planning Team
 primary: strategy
 also: [data, design]
 roles: [PM, Service planning, Design]
