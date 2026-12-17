@@ -4,6 +4,7 @@ summary: Orchestra concert planning, promotional content, Korean and English pos
 period: 2025
 sort: 202504.5
 org: Merry Claus performance volunteer group, cohort 20
+orgLabel: Team
 primary: design
 roles: [Print design, Promotion and marketing PM, Concert planning]
 stack: [Poster, Print, Instagram Reels, Blog]

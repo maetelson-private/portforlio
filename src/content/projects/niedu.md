@@ -4,6 +4,7 @@ summary: Found that young adults quit the news because it never adds up to under
 period: 2025
 sort: 202511
 org: UNIS (Ewha startup society)
+orgLabel: Team
 primary: strategy
 roles: [Planning lead, Research, BM]
 mine: "As planning lead, framed the problem from 21 interviews, and designed the business model and the 34-person comparison test."

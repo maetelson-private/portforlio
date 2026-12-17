@@ -3,6 +3,7 @@
 //  2) 사례마다 검색에 잡히는 페이지 dist/projects/<slug>/ 와 공유 이미지 dist/og/<slug>.png 를 만들고
 //  3) AI 검색용 llms.txt, llms-full.txt 를 만든다
 // 홈 화면은 지금처럼 자바스크립트로 다시 그리므로 보이는 모습은 그대로다.
+import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import vm from 'node:vm';
@@ -13,6 +14,7 @@ const SITE = 'https://maetelson-private.github.io';
 const HOME = `${SITE}/portforlio/`;
 const DIST = resolve('dist');
 
+const V = createHash('sha1').update(readFileSync('public/data.js')).update(readFileSync('public/tpl.js')).digest('hex').slice(0, 8);
 // data.js, tpl.js를 브라우저처럼 실행
 const win = {};
 const ctx = vm.createContext({ window: win });
@@ -138,6 +140,8 @@ const ld = (o) => `<script type="application/ld+json">${JSON.stringify(o).replac
 
 /* ---------- 1) home ---------- */
 let home = readFileSync(resolve(DIST, 'index.html'), 'utf8');
+// 브라우저가 예전 data.js, tpl.js를 캐시에서 쓰지 않도록 내용 해시를 붙인다
+home = home.replace('src="data.js"', `src="data.js?v=${V}"`).replace('src="tpl.js"', `src="tpl.js?v=${V}"`);
 const fill = (from, to) => {
   if (!home.includes(from)) throw new Error(`prerender: home page has no ${from}`);
   home = home.replace(from, () => to);
@@ -207,7 +211,7 @@ ${caseHead(p)}
   <main id="cb">${T.caseBody(P, i, C, true)}</main>
   <footer class="grid lab g" style="padding-block:24px"><span class="c1-3">© ${new Date().getFullYear()} ${esc(S.name)}</span><span class="c4-12"><a href="../../#about"><span class="ul">About</span></a>&emsp;<a href="../../#contact"><span class="ul">Contact</span></a></span></footer>
 </article>
-<script src="../../data.js"></script>
+<script src="../../data.js?v=${V}"></script>
 <script>
 /* video: local greyscale file first, then the online copy */
 document.querySelectorAll('video[data-k]').forEach(function(v){var c=window.CLIPS[v.dataset.k],f=v.closest('.frame');if(!c){f&&f.classList.add('nv');return}

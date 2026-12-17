@@ -3,7 +3,8 @@ title: MUSAI
 summary: A brokerage service for renting and trying out musical instruments
 period: 2024 ~ 2025
 sort: 202412
-org: Startup project
+org: MUSAI startup team
+orgLabel: Team
 primary: strategy
 also: [design]
 roles: [PM / PO, Content design, MOU · IR, MVP]

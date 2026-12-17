@@ -202,7 +202,7 @@ window.PROJECTS = [
   award: "Grand Prize, UNIS Demo Day",
   line: "Found that young adults quit the news because it never adds up to understanding, and designed a learning flow that measurably sped up how fast testers grasped an issue",
   part: "As planning lead, framed the problem from 21 interviews, and designed the business model and the 34-person comparison test.",
-  client: "UNIS (Ewha startup society)", period: "2025", role: "Planning lead, Research, BM",
+  client: "UNIS (Ewha startup society)", clientLabel: "Team", period: "2025", role: "Planning lead, Research, BM",
   tools: "Interviews, comparison test, subscription BM",
   stat: ["30→18s", "time to grasp one issue across outlets"],
   problem: "People in their 20s and 30s read the news but often can't explain it, like why a war pushes up the price of gold. Summary newsletters and AI give a feeling of having read something without anything sticking.",
@@ -228,7 +228,7 @@ window.PROJECTS = [
   slug: "here-and-now", year: 2025, title: "here&now", fields: ["strategy"],
   line: "Traced untrustworthy date spots back to the market leader's business model, and designed a service whose own terms bring better venues in",
   part: "As planning lead, set the business model, the core features, and the go-to-market plan.",
-  client: "KUSITMS cohort 32 meetup project · team of 8", period: "2025.08 – 2026.02", role: "Planning lead, Research, BM · GTM",
+  client: "KUSITMS cohort 32 meetup project, team of 8", clientLabel: "Team", period: "2025.08 – 2026.02", role: "Planning lead, Research, BM · GTM",
   tools: "User research, IA, BM, GTM, TAM-SAM-SOM",
   stat: ["₩50.4B", "SOM across 12,000 venues near universities"],
   problem: "78% of 18 interviewees found planning a date course stressful. Most place information is ads, and finding one good place doesn't lead to the next. Existing apps covered at most two of the five things couples needed.",
@@ -275,7 +275,7 @@ window.PROJECTS = [
   award: "Selected for Pre-Startup Package Pre-incubating Y-STAR",
   line: "A platform that turns student groups' yearly sponsorship scramble into a repeatable sampling channel for brands, starting with exam-season snack events",
   part: "Shaped the service model and handled partnerships, and owned the brand, UI/UX, and content.",
-  client: "Startup team · UNIS Idea Startup Project · ORDA Come-up", period: "2025.07 – Present", role: "Branding, UI/UX, Content, Planning, FE",
+  client: "UNI:CONNECT startup team", clientLabel: "Team", period: "2025.07 – Present", role: "Branding, UI/UX, Content, Planning, FE",
   tools: "Figma, Branding, Instagram content, React",
   stat: ["36,407", "people reached with 18 student councils"],
   problem: "Our team had reached out to more than 500 companies and matched about 50 sponsorships. Every year the demand came back, but every year the process started from zero, and most deals were one-off.",
@@ -293,7 +293,8 @@ window.PROJECTS = [
   outcome: [
     "About 14,000 sponsored products delivered with 18 student councils across 4 universities and 3 companies, reaching 36,407 people",
     "Matching in under 48 hours instead of 2 weeks; sampling cost per person ₩1,000 instead of ₩5,000",
-    "Selected for 2025 Pre-Startup Package Pre-incubating Y-STAR · Top Prize, UNIS Idea Startup Project"
+    "Selected for 2025 Pre-Startup Package Pre-incubating Y-STAR · Top Prize, UNIS Idea Startup Project",
+    "Selected for Ewha's ORDA Come-Up track"
   ]
 },
 {
@@ -309,14 +310,14 @@ window.PROJECTS = [
 {
   slug: "unis-website", year: 2025, title: "UNIS Official Website", fields: ["development","design"],
   line: "Admin design and frontend for the official website of UNIS, Ewha Womans University's IT startup society",
-  client: "UNIS web development task force", period: "2025.07 – 2025.08", role: "Planning, Design, FE",
+  client: "UNIS web development task force", clientLabel: "Team", period: "2025.07 – 2025.08", role: "Planning, Design, FE",
   tools: "React, TypeScript, Vite, Tailwind CSS, React Router, shadcn/ui",
   did: ["Joined the web task force as planner and frontend developer. Split the site into public and admin pages, and owned the design and frontend of the admin side."]
 },
 {
   slug: "beautiflow", year: 2025, title: "BeautiFlow", fields: ["design"],
   line: "Booking and customer management tool for small beauty salons",
-  client: "UMC Ewha chapter side project", period: "2025.03 – 2025.08", role: "UI/UX, BI · BX, Print",
+  client: "UMC Ewha chapter side project", clientLabel: "Team", period: "2025.03 – 2025.08", role: "UI/UX, BI · BX, Print",
   tools: "Figma, Design system, Branding",
   did: ["UI/UX for the booking and customer management flows", "Service BI and brand experience", "Printed promotional materials"],
   outcome: ["Launched the landing page", "Later led the next cohort of designers as design lead of the UMC Ewha chapter"]
@@ -324,7 +325,7 @@ window.PROJECTS = [
 {
   slug: "merry-claus", year: 2025, title: "Merry Claus Promotion and Marketing", fields: ["design"],
   line: "Orchestra concert planning, promotional content, Korean and English posters, and handout cards",
-  client: "Merry Claus performance volunteer group, cohort 20", period: "2025", role: "Print design, Promotion and marketing PM, Concert planning",
+  client: "Merry Claus performance volunteer group, cohort 20", clientLabel: "Team", period: "2025", role: "Print design, Promotion and marketing PM, Concert planning",
   tools: "Poster, Print, Instagram Reels, Blog",
   did: ["Concert posters (Korean and English) and handout cards", "Instagram posts and reels, filming, blog writing, partnership proposals", "Managed the choir section and planned the concert"],
   outcome: ["Posters and cards for an audience of about 300"]
@@ -332,7 +333,7 @@ window.PROJECTS = [
 {
   slug: "musai", year: 2024, title: "MUSAI", fields: ["strategy","design"],
   line: "A brokerage service for renting and trying out musical instruments",
-  client: "Startup project", period: "2024 – 2025", role: "PM / PO, Content design, MOU · IR, MVP",
+  client: "MUSAI startup team", clientLabel: "Team", period: "2024 – 2025", role: "PM / PO, Content design, MOU · IR, MVP",
   tools: "Figma, No-code, DB design",
   stat: ["−92%", "average rental price for a one-month rental"],
   problem: "Both the rental market and spending on cultural leisure were growing, but trying out and renting an instrument was still expensive and inconvenient.",

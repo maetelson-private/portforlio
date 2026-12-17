@@ -3,7 +3,8 @@ title: UNI:CONNECT
 summary: A platform that turns student groups' yearly sponsorship scramble into a repeatable sampling channel for brands, starting with exam-season snack events
 period: 2025.07 ~ Present
 sort: 202507.8
-org: Startup team · UNIS Idea Startup Project · ORDA Come-up
+org: UNI:CONNECT startup team
+orgLabel: Team
 primary: design
 also: [strategy]
 roles: [Branding, UI/UX, Content, Planning, FE]

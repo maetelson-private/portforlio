@@ -3,7 +3,8 @@ title: here&now
 summary: Traced untrustworthy date spots back to the market leader's business model, and designed a service whose own terms bring better venues in
 period: 2025.08 ~ 2026.02
 sort: 202509
-org: KUSITMS cohort 32 meetup project · team of 8
+org: KUSITMS cohort 32 meetup project, team of 8
+orgLabel: Team
 primary: strategy
 roles: [Planning lead, Research, BM · GTM]
 mine: "As planning lead, set the business model, the core features, and the go-to-market plan."
