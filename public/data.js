@@ -124,25 +124,6 @@ window.PROJECTS = [
   limits: "The prototype tests were small and run by me, so the numbers show which flows worked better, not how the market would respond."
 },
 {
-  slug: "persona-pipeline", year: 2026, title: "Persona Pipeline", fields: ["data","development","strategy"],
-  line: "A research pipeline that keeps only the personas backed by verified evidence from public community data",
-  client: "LOGUE capstone · Personal research engineering",
-  period: "2026.04 – 2026.07", role: "Pipeline design, Data engineering, Research",
-  tools: "Python 3.11, parquet, Rule + LLM labeling, Clustering, Quality gates, unittest",
-  stat: ["3", "personas cleared for final use"],
-  problem: "LLMs can produce convincing personas from weak evidence. Community data is noisy, full of duplicates, and varies in reliability by source. Even when two posts describe the same pain point, a Stack Overflow debugging thread and a Reddit complaint are not equally reliable as evidence.",
-  did: [
-    "Staged pipeline: collection, normalization, noise filter, relevance filter, episode building, rule/LLM labeling, axis discovery, clustering and scoring, quality gates, workbook output. Each stage can be rerun and its output traced.",
-    "Quality gates: separate checks for coverage, source balance, source concentration, weak-source debt, and evidence for representative cases.",
-    "Separate judgment levels: whether each persona is claimable, apart from whether the whole workbook is deck-ready."
-  ],
-  outcome: [
-    "3 personas ready for final use, 1 open for conditional review",
-    "Clusters without enough evidence were not promoted and kept for diagnostics only",
-    "The workbook still has a source balance issue, so it was set at reviewable, not for presentations"
-  ]
-},
-{
   slug: "lotte-mart", year: 2026, title: "Lotte Mart 3040 Pilot Store", fields: ["strategy","data","design"],
   award: "Grand Prize (1st place), Lotte Mart industry-academia project",
   line: "Reframed Lotte Mart's dwell-time goal as a decision-fatigue problem, and turned it into a meal-solution pilot store for working moms",

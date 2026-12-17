@@ -7,7 +7,7 @@ org: LOGUE capstone · Personal research engineering
 primary: data
 also: [development, strategy]
 roles: [Pipeline design, Data engineering, Research]
-featured: true
+draft: true
 stack: [Python 3.11, parquet, Rule + LLM Labeling, Clustering, Quality Gates, unittest]
 links:
   repo: https://github.com/maetelson/persona-pipeline

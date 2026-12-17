@@ -24,4 +24,4 @@ Set up the capstone team's GitHub organization and its FE, BE, AI, and docs repo
 
 ## Related
 
-To define LOGUE's target users, I built a separate research pipeline that extracts persona evidence from public community data. Details are in the Persona Pipeline project.
+To define LOGUE's target users, I built a separate research pipeline that extracts persona evidence from public community data.
