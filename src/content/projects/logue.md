@@ -3,7 +3,8 @@ title: LOGUE
 summary: An AI service that connects data sources and analyzes them through conversation (Ewha Womans University 2026 capstone)
 period: 2026.03 ~ 2026.06
 sort: 202603.5
-org: Ewha Womans University Capstone Design · 26-ewha-capstone-logue
+org: LOGUE capstone team, Ewha Womans University
+orgLabel: Team
 primary: development
 also: [data, strategy]
 roles: [Planning, FE, API design]

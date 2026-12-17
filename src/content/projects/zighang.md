@@ -3,7 +3,7 @@ title: Zighang Onboarding Personalization
 summary: Reframed a 0.66% sign-up rate as a missing reason to sign up, and designed onboarding and recommendations that show their value before asking for data
 period: 2025.08 ~ 2025.09
 sort: 202508
-org: Corporate partner project (with Zighang)
+org: Zighang
 primary: data
 also: [strategy]
 roles: [PM, Service planning]

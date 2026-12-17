@@ -3,7 +3,8 @@ title: Medimo
 summary: A platform that connects farms and veterinarians to manage livestock care in one place
 period: 2025.07 (3-day hackathon)
 sort: 202507.5
-org: UNIS (Ewha startup society) U-KATHON
+org: Medimo hackathon team
+orgLabel: Team
 primary: design
 also: [strategy]
 roles: [UI/UX, BI, IA · user flow, Planning]

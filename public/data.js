@@ -153,7 +153,7 @@ window.PROJECTS = [
 {
   slug: "logue", year: 2026, title: "LOGUE", fields: ["development","data","strategy"],
   line: "An AI service that connects data sources and analyzes them through conversation (Ewha Womans University 2026 capstone)",
-  client: "Ewha Womans University Capstone Design",
+  client: "LOGUE capstone team, Ewha Womans University", clientLabel: "Team",
   period: "2026.03 – 2026.06", role: "Planning, FE, API design",
   tools: "TypeScript, React, Swagger · OpenAPI, GitHub Actions, Codex · Claude review skills",
   stat: ["115", "pull requests opened to the main repo"],
@@ -251,7 +251,7 @@ window.PROJECTS = [
   award: "Excellence Award (2nd place), corporate project final presentation",
   line: "Reframed a 0.66% sign-up rate as a missing reason to sign up, and designed onboarding and recommendations that show their value before asking for data",
   part: "As PM, led the project from research to the final pitch: reframed the problem after the first test failed, and designed the recommendation and ranking logic.",
-  client: "Corporate partner project (with Zighang)", period: "2025.08 – 2025.09", role: "PM, Service planning",
+  client: "Zighang", period: "2025.08 – 2025.09", role: "PM, Service planning",
   tools: "Notion, FigJam, Figma, Maze, React, Spring Boot, Clova OCR, GPT API",
   stat: ["−92%", "AI cost per request after comparing LLMs"],
   problem: "Zighang grew to about 100,000 monthly job seekers. Personalization would fix its slowing search, but it needs user data, and only 0.66% of visitors signed up. Without sign-ups there's no personalization, and without personalization there's no reason to sign up.",
@@ -301,7 +301,7 @@ window.PROJECTS = [
   slug: "medimo", year: 2025, title: "Medimo", fields: ["design","strategy"],
   award: "Excellence Award, UNIS U-KATHON",
   line: "A platform that connects farms and veterinarians to manage livestock care in one place",
-  client: "UNIS U-KATHON", period: "2025.07 (3-day hackathon)", role: "UI/UX, BI, IA · user flow, Planning",
+  client: "Medimo hackathon team", clientLabel: "Team", period: "2025.07 (3-day hackathon)", role: "UI/UX, BI, IA · user flow, Planning",
   tools: "Figma, IA, User flow, Branding",
   problem: "Farms find it inefficient to request care and have no way to track treatment history or vaccinations. Veterinarians manage schedules by phone.",
   did: ["Defined the problem through interviews and research, then designed the IA and user flows.", "Emergency and routine care requests with real-time vet matching; automated treatment records; vaccination schedules with reminders.", "Designed the full UI/UX and the logo."],
@@ -343,9 +343,10 @@ window.PROJECTS = [
 {
   slug: "gosari", year: 2024, title: "Gosari", fields: ["strategy"],
   line: "Business model for a space brokerage service built for older adults",
-  client: "Hyundai Motor Chung Mong-Koo Foundation FutuRES College, cohort 3", period: "2024.07 – 2024.08", role: "Planning, BM design, IR",
+  client: "Gosari team", clientLabel: "Team", period: "2024.07 – 2024.08", role: "Planning, BM design, IR",
   problem: "Could elderly welfare programs become sustainable businesses instead of one-off support?",
-  did: ["Framed the service from a cultural and economic angle rather than a welfare one, and designed an intangible infrastructure with a different revenue model.", "Took part in every stage from problem definition to BM design and IR."]
+  did: ["Framed the service from a cultural and economic angle rather than a welfare one, and designed an intangible infrastructure with a different revenue model.", "Took part in every stage from problem definition to BM design and IR."],
+  outcome: ["Built in Hyundai Motor Chung Mong-Koo Foundation FutuRES College, cohort 3"]
 }
 ];
 
