@@ -67,7 +67,7 @@ window.PROJECTS = [
   slug: "kidsning-esg-dd", year: 2026, title: "Kidsning M&A ESG Due Diligence", fields: ["investment","strategy","data"],
   line: "Sell-side ESG due diligence on a parenting commerce company, showing that its risks were fixable gaps to price in rather than reasons to walk away",
   part: "Worked on every part of the diligence, from choosing the framework and designing the 62 indicators to valuation, the deal structure, and buyer fit.",
-  client: "Ewha Womans University Entrepreneurship Interdisciplinary Major × Listing M&A Due Diligence Project · team of 6",
+  client: "Kidsning Inc.",
   period: "2026.03 – 2026.06", role: "ESG assessment framework design, Research · interviews, Value-up · buyer fit",
   tools: "KVIC Venture ESG, MSCI ESG Key Issues, SASB E-commerce, Materiality matrix, EV/GMV comparable deals, DLOM",
   stat: ["62", "indicators built from 64 frameworks scored"],

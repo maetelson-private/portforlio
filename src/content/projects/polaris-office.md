@@ -1,5 +1,5 @@
 ---
-title: Polaris Office × DECK
+title: Polaris Office
 summary: Found that people keep apps where their habits and saved work live, and built four Gen Z segment strategies around it, each testable in a working prototype
 period: 2026.05 ~ 2026.06
 sort: 202605
